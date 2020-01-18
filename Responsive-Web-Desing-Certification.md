@@ -33,3 +33,5 @@ La parte de hipertexto de HTLM proviene de los primeros días de la Web y su cas
 A medida que las páginas web y las aplicaciones web se vuelven más complejas, el Consorcio W3 actualiza la especificación HTML para garantizar que una página web se pueda mostrar de manera mas confiable en cualquier navegador. La última versión de HTML es HTML5.
 
 En esta sección presenta cómo usar elementos HTML para dar estructura y significado a su contenido web.
+
+[enlazamos código para descargar](Codes_Basic_HTML/comment-out-html.html)
