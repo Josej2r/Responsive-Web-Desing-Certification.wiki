@@ -156,3 +156,6 @@ Inserte una etiqueta img, después del elemento main. Ahora configure el atribut
 Finalmente, no olvide dar a su imagen un texto alternativo.
 
 El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/add-images-to-your-website.html)
+
+### Link to External Pages with Anchor Elements
+
