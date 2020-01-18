@@ -71,3 +71,44 @@ Y su salida [Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certifica
 <h1>Hello World</h1>
 <h2>CatPhotoApp</h2>
 <p>Hello Paragraph</p>
+
+### Fill in the Blank with Placeholder Text
+
+Los desarrolladore web usan tradicionalmente el texto _lorem ipsum text_ como texto de marcador de posición. Este texto se extrae de un famoso pasaje de Cicerón de la antigua Roma.
+El texto _Lorem ipsum_ ha sido utilizado como texto de marcador de posición por las máquinas de escribir desde el siglo XVI, y esta tradición continúa en la web.
+Bueno, cinco siglos es lo suficientemente largo. Como estamos contruyendo una CatPhotoApp, usemos algo llamado _" texto de kitty ipsum"_
+Vamos a sustituir el código que teníamos en el elemento párrafo, quedando tal que así:
+```<h1>Hello World</h1>
+
+<h2>CatPhotoApp</h2>
+
+<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+```
+El código se encuentra aquí -> [Donwload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/fill-in-the-blank-with-placeholder-text.html)
+
+### Uncomment HTML
+Comentar es una forma de dejar comentarios para otros desarrolladores dentro de su código sin afectar el resultado resultante que se muestra al usuario final.
+Comentar también es una forma conveniente de hacer que el código esté inactivo sin tener que eliminarlo por completo.
+Los comentarios en HTML se abre con ```<!--``` y se cierra con ```-->```
+Disponemos des este código al que le tenemos que quitar la parte comentada.[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/uncomment-html.html)
+```<!--
+<h1>Hello World</h1>
+
+<h2>CatPhotoApp</h2>
+
+<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+-->
+```
+### Comment out HTML
+Recuerde que para comenzar un comentario, debe usar ``` <!--```y para finalizar ```-->```
+
+Ahora vamos a comentar los elementos h1 y p mientras que vamos a dejar sin comentar el elemento h2.
+
+El código lo podemos encontrar aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/comment-out-html.html)
+
+### Delete HTML Elements 
+
+Nuestro teléfono no tiene mucho espacio vertical. Eliminemos los elementos innecesarios para que podamos comenzar a construir nuestra CatPhotoApp. 
+Así que vamos a eliminar el elemento h1.
+
+El código lo podemos encontrar aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/delete-html-elements.html)
