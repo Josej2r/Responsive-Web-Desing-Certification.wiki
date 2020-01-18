@@ -112,3 +112,20 @@ Nuestro teléfono no tiene mucho espacio vertical. Eliminemos los elementos inne
 Así que vamos a eliminar el elemento h1.
 
 El código lo podemos encontrar aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/delete-html-elements.html)
+
+### Introduction to HTML5 Elements
+
+HTML presenta etiquetas HTML más descriptivas. Estas incluyen: main, footer, nav, vide, article, section y otras.
+Estas etiquetas dan una estructura descriptiva a su HTML, hacen que su HTML sea más fácil de leer y ayuda con la optimización del motor de búsqueda (SEO) y accesibilidad. La etiqueta HTML5 principal ayuda a los motores de búsqueda y a otros desarrolladores a encontrar el contenido principal de su página.
+Ejemplo de uso de un elemento main, con dos elementos secundarios anidados en su interior:
+
+```
+<main> 
+  <h1>Hello World</h1>
+  <p>Hello Paragraph</p>
+</main>
+```
+
+Vamos a crear un segundo elemento p después del ya existente con el siguiente texto _Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched._
+A continuación, crearemos un elemento main y anidaremos los dos elementos p dentro.
+El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/introduction-to-html5-elements.html)
