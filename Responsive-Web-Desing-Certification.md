@@ -34,4 +34,3 @@ A medida que las páginas web y las aplicaciones web se vuelven más complejas, 
 
 En esta sección presenta cómo usar elementos HTML para dar estructura y significado a su contenido web.
 
-[enlazamos código para descargar](Codes_Basic_HTML/comment-out-html.html)
