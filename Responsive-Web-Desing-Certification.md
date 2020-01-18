@@ -128,4 +128,31 @@ Ejemplo de uso de un elemento main, con dos elementos secundarios anidados en su
 
 Vamos a crear un segundo elemento p después del ya existente con el siguiente texto _Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched._
 A continuación, crearemos un elemento main y anidaremos los dos elementos p dentro.
+
 El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/introduction-to-html5-elements.html)
+
+### Add Images to Your Website 
+Puede agregar imágenes a su sitio web utilizando el elemento img y señalar la URL de una imagen específica utilizando el atributo src.
+
+Un ejemplo de esto sería:
+```<img src="https://www.your-image-source.com/your-image.jpg">```
+
+Tenga en cuenta que los elementos img se autocierran.
+
+Todos los elementos img deben tener un atributo alt. El texto dentro de un atributo alt se utiliza para lectores de pantalla para mejorar la accesibilidad y se muestra si la imagen no se carga.
+Sí la imagen es puramente decorativa, se recomienda utilizar un atributo alt vacío.
+Idealmente, el atributo alt no debe contener caracteres especiales a menos que sea necesario.
+
+Agreguemos un atributo alt a nuestro ejemplo img anterior.
+
+```
+<img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up.">
+```
+
+Intentemos agregar una imagen a nuestro sitio web:
+
+Inserte una etiqueta img, después del elemento main. Ahora configure el atributo src para que apunte a esta url: https://bit.ly/fcc-relaxing-cat
+
+Finalmente, no olvide dar a su imagen un texto alternativo.
+
+El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/add-images-to-your-website.html)
