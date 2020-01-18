@@ -210,3 +210,44 @@ Eliminamos el atributo target="_blank" de la etiqueta de a, ya que esto hace que
 Luego agregue un atributo de identificación con un valor de "footer" al elemento <footer> en la parte inferior de la página.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/link-to-internal-sections-of-a-page-with-anchor-elements.html)
+
+### Nest an Anchor Element within a Paragraph
+
+Puedes anidar enlaces dentro de otros elementos de texto
+
+```<p>
+  Here's a <a target="_blank" href="http://freecodecamp.org"> link to freecodecamp.org</a> for you to follow.
+</p> 
+```
+
+Analicemos el ejemplo: el texto normal está envuelto en el elemento p: `` <p> Here's a ... for you to follow. </p> `` Lo siguiente es el elemento de anclaje a que requiere etiqueta de cierre: `` <a> ... </a> `` target es un atributo de etiqueta de anclaje que especifica dónde abrir el enlace y el valor "_blank" especifica para abrir el enlace en una nueva pestaña, href es un atributo que contiene la dirección URL del enlace:
+`` <a href="http://freecodecamp.org"> ... </a> `` El texto, "link to freecodecamp.org", dentro del elemento llamado anchor text, mostrará un enlace para hacer clic:
+``<a href=" ... ">link to freecodecamp.org</a>`` El resultado final del ejemplo se verá así:
+<p>
+  Here's a <a target="_blank" href="http://freecodecamp.org"> link to freecodecamp.org</a> for you to follow.
+</p>
+
+Ahora anide el elemento a existente dentro de un nuevo elemento p (justo después del elemento principal). El nuevo párrafo debe tener un texto que diga "View more cat photos", donde "cat photos" es un enlace, y el resto del texto es sin formato.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/nest-an-anchor-element-within-a-paragraph.html)
+
+### Make Dead Links Using the Hash Symbol
+
+A veces, desea agregar elementos a , a su sitio web antes de saber dónde se vincularán.
+Esto también es útil cuando está cambiando el comportamiento de un enlace usando JavaScript, del cual aprenderemos más adelante.
+
+Lo que vamos a hacer es: el valor actual del atributo href es un enlace que apunta a "http://freecatphotoapp.com" Reemplazamos el valor del atributo href con un #, también conocido como símbolo hash para crear un enlace muerto. Por ejemplo: `` href="#"``
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/make-dead-links-using-the-hash-symbol.html)
+
+### Turn an Image into a Link
+
+Puedes convertir elementos en enlaces al anidarlos dentro de un elemento a.
+
+Anidemos la imagen del gato dentro de un elemento a. Un ejemplo sería este: `` <a href="#"><img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera."></a> `` 
+
+Recuerde usar # como su propiedad href de un elemento para convertirlo en un enlace muerto.
+Coloque la imagen dentro de un elemento a.
+Una vez que hayas hecho esto, coloca el cursor sobre tu imagen con el cursor. El puntero normal del cursor debe convertirse en el puntero de hacer clic en el enlace. La foto ahora es un enlace.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/turn-an-image-into-a-link.html)
