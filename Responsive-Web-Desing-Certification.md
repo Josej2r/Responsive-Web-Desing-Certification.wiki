@@ -159,3 +159,54 @@ El código de solución lo podemos encontrar aquí: [Download](https://github.co
 
 ### Link to External Pages with Anchor Elements
 
+Puedes usar elementos a (anchor ancla) para vincular a contenido fuera de su página web.
+
+Un elemento a necesita un dirección de destino llamada atributo href. También necesitan texto de anclaje. Aquí un ejemplo.
+
+``` <a href="https://freecodecamp.org">this links to freecodecamp.org</a> ```
+
+Luego, su navegador mostraré el texto _this links to freecodecamp.org_ como un enlace en el que puede hacer clic. Y ese enlace lo llevará a la dirección web  https://www.freecodecamp.org 
+
+Vamos a crear un elemento a que se vincule a http://freecatphotoapp.com y que tengo como texto de anclaje "cat photos".
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/link-to-external-pages-with-anchor-elements.html)
+
+### Link to Internal Sections of a Page with Anchor Elements
+
+Los elementos a (anchor) también se pueden usar para crear enlaces internos para saltar a diferentes secciones dentro de una página web.
+Para crear un enlace interno, asigne el atributo href un símbolo # más el valor del atributo id para el elemento al que se desea vincular internamente, generalmente más abajo en la página.Luego debe agregar el mismo atributo de identificación al elemento al que se está vinculando. Una identificación es un atributo que describe de forma exclusiva un elemento.
+
+A continuación se muestra un ejemplo de un enlace de anclaje interno y su elemento de destino:
+
+```
+<a href="#contacts-header">Contacts</a>
+...
+<h2 id="contacts-header">Contacts</h2>
+```
+
+Cuando los usuarios hacen clic en el enlace Contactos, serán llevados a la sección de la página web con el elemento del encabezado Contactos.
+
+Ahora vamos a trabajar con el siguiente código:
+```
+<h2>CatPhotoApp</h2>
+<main>
+
+  <a href="http://freecatphotoapp.com" target="_blank">cat photos</a>
+
+  <img src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back.">
+
+  <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+  <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+  <p>Meowwww loved it, hated it, loved it, hated it yet spill litter box, scratch at owner, destroy all furniture, especially couch or lay on arms while you're using the keyboard. Missing until dinner time toy mouse squeak roll over. With tail in the air lounge in doorway. Man running from cops stops to pet cats, goes to jail.</p>
+  <p>Intently stare at the same spot poop in the plant pot but kitten is playing with dead mouse. Get video posted to internet for chasing red dot leave fur on owners clothes meow to be let out and mesmerizing birds leave fur on owners clothes or favor packaging over toy so purr for no reason. Meow to be let out play time intently sniff hand run outside as soon as door open yet destroy couch.</p>
+
+</main>
+
+<footer>Copyright Cat Photo App</footer>
+```
+
+Vamos a cambiar nuestro enlace externo a un enlace interno, cambiando el atributo href a "#footer" y el texto de "cat photos" a "Jump to Bottom"
+Eliminamos el atributo target="_blank" de la etiqueta de a, ya que esto hace que el documento vinculado se abra en una nueva pestaña.
+Luego agregue un atributo de identificación con un valor de "footer" al elemento <footer> en la parte inferior de la página.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/link-to-internal-sections-of-a-page-with-anchor-elements.html)
