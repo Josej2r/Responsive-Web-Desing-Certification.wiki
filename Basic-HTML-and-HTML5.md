@@ -369,3 +369,23 @@ Se considera una mejor práctica establecer un atributo ``for`` en el elemento `
 Agregue un par de botones de radio a su formulario, cada uno anidado en su propio elemento de label. Uno debe tener la opción de interior y el otro debe tener la opción de exterior. Ambos deber compartir el atributo de name de indoor-outdoor para crear un grupo de radio.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-set-of-radio-buttons.html)
+
+### Create a Set of Checkboxes
+
+Los formularios suelen usar casillas de verificación para las preguntas que pueden tener más de una respuesta.
+
+Las casillas de verificación son un tipo de input.
+Cada una de las casillas de verificación puede anidarse dentro de su propio elemento de label. Al envolver un elemento de entrada dentro de label, asociará automáticamente la entrada de la casilla de verificación con el elemento de label que lo rodea.
+
+Todas las input de las casillas de verificación relacionadas deben tener el mismo atributo de nombre.
+
+Se considera la una buena práctica definir explícitamente la relación entre una imput y su correspondiente label configurando el atributo for en el elemento de label para que coincida con el atributo id del elemento de input asociado.
+
+Aquí hay un ejemplo de una casilla de verificación:
+```
+<label for="loving"><input id="loving" type="checkbox" name="personality"> Loving</label>
+```
+
+Agregamos a nuestro formulario un conjunto de tres casillas de verificación. Cada casilla de verificación debe estar anidada dentro de su propio elemento de label. Los tres deberían de compartir el atributo de name de personality.
+
+El código se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-set-of-checkboxes.html)
