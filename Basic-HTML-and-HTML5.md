@@ -318,3 +318,53 @@ Por ejemplo:
 Anide su campo de texto dentro de un elemento form, y agregue el atributo ``action="/submit-cat-photo"`` al elemento de formulario.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-form-element.html)
+
+### Add a Submit Button to a Form
+
+Agreguemos un botón de sumbit al formulario. Al hacer clic en ese botón, se enviarán los datos de su formulario a la URL que especificó con el atributo de acción de su formulario.
+
+Aquí hay un ejemplo de botón de envío:
+
+`` <button type="submit">this button submits the form</button>``
+
+Agreguemos un botón como el último elemento del formulario con el texto "Submit"
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/add-a-submit-button-to-a-form.html)
+
+### Use HTML5 to Require a Field
+
+Puede requerir campos de formulario específicos para que su usuario no pueda enviar su formulario hasta que no los haya completado.
+Por ejemplo, si desea que se requiera un campo de entrada de texto, puede agregar al atributo ``required`` dentro de su elemento input, de esta manera: ``<input type="text" required>``
+
+
+Haga que su input, sea una campo obligatorio, de modo que su usuario no pueda enviar el formulario sin completar este campo. Luego intente enviar el formulario sin ingresar ningún texto. ?Ves cómo tu formulario de HTML5 te notifica que el campo es obligatorio?
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/use-html5-to-require-a-field.html)
+
+### Create a Set of Radio Buttons
+
+Puede usar los botones radio buttons para las preguntas en las que desea que el usuario solo le dé una respuesta entre varias opciones.
+
+Los radio buttons son un tipo de input.
+
+Cada uno de los botones radio se pueden anidar dentro de su propio elemento label. Al envolver un elemento de entrada dentro de un elemento label, asociará automáticamente la entrada del botón de radio con el elemento de label que lo rodea.
+
+Todos los botones de radio deben ir relacionados con el mismo atributo de name para crear un grupo de botones de radio. Al crear un grupo de radio, la selección de cualquier botón de radio deseleccionará automáticamente los otros botones dentro del mismo grupo asegurando que el usuario proporcione una sola respuesta.
+
+Aquí un ejemplo de un radio botón:
+
+```
+<label> 
+  <input type="radio" name="indoor-outdoor">Indoor 
+</label>
+```
+Se considera una mejor práctica establecer un atributo ``for`` en el elemento ``label``, con un valor que coincida con el valor del atributo ``id`` del elemento ``inut``. Esto permite que las tecnologías de asistencia creen una relación vinculada entre la etiqueta y el elemento de entrada secundario. Por ejemplo:
+
+´´´
+<label for="indoor"> 
+  <input id="indoor" type="radio" name="indoor-outdoor">Indoor 
+</label>
+```
+
+Agregue un par de botones de radio a su formulario, cada uno anidado en su propio elemento de label. Uno debe tener la opción de interior y el otro debe tener la opción de exterior. Ambos deber compartir el atributo de name de indoor-outdoor para crear un grupo de radio.
+
