@@ -360,7 +360,7 @@ Aquí un ejemplo de un radio botón:
 ```
 Se considera una mejor práctica establecer un atributo ``for`` en el elemento ``label``, con un valor que coincida con el valor del atributo ``id`` del elemento ``inut``. Esto permite que las tecnologías de asistencia creen una relación vinculada entre la etiqueta y el elemento de entrada secundario. Por ejemplo:
 
-´´´
+```
 <label for="indoor"> 
   <input id="indoor" type="radio" name="indoor-outdoor">Indoor 
 </label>
