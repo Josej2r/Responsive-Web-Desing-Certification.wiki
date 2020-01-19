@@ -368,3 +368,4 @@ Se considera una mejor práctica establecer un atributo ``for`` en el elemento `
 
 Agregue un par de botones de radio a su formulario, cada uno anidado en su propio elemento de label. Uno debe tener la opción de interior y el otro debe tener la opción de exterior. Ambos deber compartir el atributo de name de indoor-outdoor para crear un grupo de radio.
 
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-set-of-radio-buttons.html)
