@@ -249,3 +249,72 @@ Coloque la imagen dentro de un elemento a.
 Una vez que hayas hecho esto, coloca el cursor sobre tu imagen con el cursor. El puntero normal del cursor debe convertirse en el puntero de hacer clic en el enlace. La foto ahora es un enlace.
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/turn-an-image-into-a-link.html)
+
+### Create a Bulleted Unordered List
+
+HTML tiene un elemento especial para crear listas ordenadas o listas de estilo de viñetas.
+
+Las listas desordenadas comienzan con un elemento <ul> de apertura, seguido de cualquier número de elementos <li>. Finalmente, las listas se cierran con un </ul>.
+Por ejemplo:
+```
+<ul>
+  <li>milk</li>
+  <li>cheese</li>
+</ul>
+```
+Crearía una lista de estilo viñeta con "leche" y "queso".
+
+En el último código que teníamos eliminaremos los dos elementos p y crearemos  una lista con tres puntos, de tres cosas que los gatos adoran al final de la página.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-bulleted-unordered-list.html)
+
+### Create an Ordered List
+
+HTML tiene otro elemento especial para crear listas ordenadas o listas numeradas.
+Las listas ordenadas comienzan con un elemento ``<ol>`` de apertura seguido de cualquier número de elementos ``<li>``. Finalmente, las listas ordenadas se cierran con la etiqueta ``</ol>``
+Por ejemplo:
+```
+<ol>
+  <li>Garfield</li>
+  <li>Sylvester</li>
+</ol>
+```
+Este código crearía una lista numerada de "Garfield" y "Sylvester".
+
+Ahora crearemos una lista ordena, con tres cosas que los gatos odian.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-an-ordered-list.html)
+
+### Create a Text Field
+
+Ahora creemos un formulario web.
+
+Los elementos input son una forma conveniente de obtener información del usuario. Puede crear una entrada de texto como esta:
+``<input type="text">``
+
+Tenga en cuenta que los elementos input se auto cierran.
+
+Creemos un elementos de entrada de texto debajo de las listas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-text-field.html)
+
+### Add Placeholder Text to a Text Field
+
+El texto de marcador de posición en lo que se muestra en su elemento de entrada antes de que su usuario haya ingresado algo.
+Puede crear texto de marcado de posición de esta manera:
+`` <input type="text" placeholder="this is placeholder text">`` 
+
+Establezca el valor del marcado de posición de su entrada de texto como "cat photo URL".
+
+El código con la solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/add-placeholder-text-to-a-text-field.html)
+
+### Create a Form Element
+
+Puede crear formulario web que realmente envíen datos a un servidor utilizando nada mas que HTML puro. Puede hacer esto especificando una acción en su elemento form.
+Por ejemplo:
+``<form action="/url-where-you-want-to-submit-form-data"></form>``
+
+
+Anide su campo de texto dentro de un elemento form, y agregue el atributo ``action="/submit-cat-photo"`` al elemento de formulario.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-form-element.html)
