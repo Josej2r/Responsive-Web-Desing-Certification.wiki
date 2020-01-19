@@ -1,1 +1,251 @@
+# Basic HTML and HTML5
 
+## Introducción a HTML y HTML 5
+HTML o HyperText Markup Language, es un lenguaje de marcas usado para describir la estructura de una página web.Utiliza una sintaxis o notación especial para organizar y proporcionar información sobre la página al navegador. Los elementos generalmente tienen etiquetas de apertura y cierre que rodean y dan significado al contenido.Por ejemplo, hay diferentes opciones de etiqueta para colocar alrededor del texto para mostrar si es un encabezado, un párrafo o una lista
+
+Por ejemplo:
+```
+<h1>Top level heading: Maybe a page title</h1>
+
+<p>A paragraph of text. Some information we would like to communicate to the viewer. This can be as long or short as we would like.</p>
+
+<ol>
+  <li>Number one on the list</li>
+  <li>Number two</li>
+  <li>A third item</li>
+</ol>
+```
+Se convierte en:
+<h1>Top level heading: Maybe a page title</h1>
+
+<p>A paragraph of text. Some information we would like to communicate to the viewer. This can be as long or short as we would like.</p>
+
+<ol>
+  <li>Number one on the list</li>
+  <li>Number two</li>
+  <li>A third item</li>
+</ol>
+
+La parte de hipertexto de HTLM proviene de los primeros días de la Web y su caso de uso original. Las páginas generalmente contenían documentos estáticos que contenían referencia a otros documentos.Estas referencias contenían enlaces de hipertexto utilizados por el navegador para navegar al documento de referencia para que el usuario pudiera leer el documento de referencia sin tener que buscarlo manualmente.
+
+A medida que las páginas web y las aplicaciones web se vuelven más complejas, el Consorcio W3 actualiza la especificación HTML para garantizar que una página web se pueda mostrar de manera mas confiable en cualquier navegador. La última versión de HTML es HTML5.
+
+En esta sección presenta cómo usar elementos HTML para dar estructura y significado a su contenido web.
+
+Primero, comenzará creando una página web simple usando HTML. Puede editar el código es su editor de texto.
+
+Tenemos el siguiente código: 
+```
+<h1>Hello</h1>
+```
+¿Qué es un elemento HTML?
+La mayoría de elementos HTML tienen una etiqueta de apertura y una etiqueta de cierre. Las etiquetas de apertura son así:
+```<h1>``` y la de cierre ```</h1>```.
+La única diferencia entre las etiquetas de apertura y cierre es la barra diagonal después del corchete de apertura de una etiqueta de cierre.
+
+### Say Hello to HTML Elements
+
+La salida de este código sería [Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/say-hello-to-html-elements.html):
+<h1>Hello World</h1>
+
+### Headline with the h2 Element
+
+En las próximas lecciones, crearemos una aplicación web de fotos de gatos HTML5 pieza por pieza.
+El elemento h2 que agregaremos, se traduce como un encabezado de nivel dos.
+Este elemento le dice al navegador sobre la estructura de su sitio web. Los elementos h1 a menudo se usan para los encabezados principales, mientras que los elementos h2 generalmente se usan para los subtítulos. También hay elementos h3,h4,h5 y h6 para indicar diferentes niveles de subtítulos.
+
+El código sería [Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/headline-with-the-h2-element.html):
+```
+<h1>Hello World</h1>
+<h2> CatPhotoApp </h2>
+```
+### Inform with the Paragraph Element
+Los elementos p son el elemento predefinido para el texto en párrafo en los sitios web, p es la abreviatura de párrafo.
+
+Creamos un elemento p tal que: ```<p>I'm a p tag!</p>```
+El código sería:
+
+Y su salida [Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/inform-with-the-paragraph-element.html):
+<h1>Hello World</h1>
+<h2>CatPhotoApp</h2>
+<p>Hello Paragraph</p>
+
+### Fill in the Blank with Placeholder Text
+
+Los desarrolladore web usan tradicionalmente el texto _lorem ipsum text_ como texto de marcador de posición. Este texto se extrae de un famoso pasaje de Cicerón de la antigua Roma.
+El texto _Lorem ipsum_ ha sido utilizado como texto de marcador de posición por las máquinas de escribir desde el siglo XVI, y esta tradición continúa en la web.
+Bueno, cinco siglos es lo suficientemente largo. Como estamos contruyendo una CatPhotoApp, usemos algo llamado _" texto de kitty ipsum"_
+Vamos a sustituir el código que teníamos en el elemento párrafo, quedando tal que así:
+```<h1>Hello World</h1>
+
+<h2>CatPhotoApp</h2>
+
+<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+```
+El código se encuentra aquí -> [Donwload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/fill-in-the-blank-with-placeholder-text.html)
+
+### Uncomment HTML
+Comentar es una forma de dejar comentarios para otros desarrolladores dentro de su código sin afectar el resultado resultante que se muestra al usuario final.
+Comentar también es una forma conveniente de hacer que el código esté inactivo sin tener que eliminarlo por completo.
+Los comentarios en HTML se abre con ```<!--``` y se cierra con ```-->```
+Disponemos des este código al que le tenemos que quitar la parte comentada.[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/uncomment-html.html)
+```<!--
+<h1>Hello World</h1>
+
+<h2>CatPhotoApp</h2>
+
+<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+-->
+```
+### Comment out HTML
+Recuerde que para comenzar un comentario, debe usar ``` <!--```y para finalizar ```-->```
+
+Ahora vamos a comentar los elementos h1 y p mientras que vamos a dejar sin comentar el elemento h2.
+
+El código lo podemos encontrar aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/comment-out-html.html)
+
+### Delete HTML Elements 
+
+Nuestro teléfono no tiene mucho espacio vertical. Eliminemos los elementos innecesarios para que podamos comenzar a construir nuestra CatPhotoApp. 
+Así que vamos a eliminar el elemento h1.
+
+El código lo podemos encontrar aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/delete-html-elements.html)
+
+### Introduction to HTML5 Elements
+
+HTML presenta etiquetas HTML más descriptivas. Estas incluyen: main, footer, nav, vide, article, section y otras.
+Estas etiquetas dan una estructura descriptiva a su HTML, hacen que su HTML sea más fácil de leer y ayuda con la optimización del motor de búsqueda (SEO) y accesibilidad. La etiqueta HTML5 principal ayuda a los motores de búsqueda y a otros desarrolladores a encontrar el contenido principal de su página.
+Ejemplo de uso de un elemento main, con dos elementos secundarios anidados en su interior:
+
+```
+<main> 
+  <h1>Hello World</h1>
+  <p>Hello Paragraph</p>
+</main>
+```
+
+Vamos a crear un segundo elemento p después del ya existente con el siguiente texto _Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched._
+A continuación, crearemos un elemento main y anidaremos los dos elementos p dentro.
+
+El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/introduction-to-html5-elements.html)
+
+### Add Images to Your Website 
+Puede agregar imágenes a su sitio web utilizando el elemento img y señalar la URL de una imagen específica utilizando el atributo src.
+
+Un ejemplo de esto sería:
+```<img src="https://www.your-image-source.com/your-image.jpg">```
+
+Tenga en cuenta que los elementos img se autocierran.
+
+Todos los elementos img deben tener un atributo alt. El texto dentro de un atributo alt se utiliza para lectores de pantalla para mejorar la accesibilidad y se muestra si la imagen no se carga.
+Sí la imagen es puramente decorativa, se recomienda utilizar un atributo alt vacío.
+Idealmente, el atributo alt no debe contener caracteres especiales a menos que sea necesario.
+
+Agreguemos un atributo alt a nuestro ejemplo img anterior.
+
+```
+<img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up.">
+```
+
+Intentemos agregar una imagen a nuestro sitio web:
+
+Inserte una etiqueta img, después del elemento main. Ahora configure el atributo src para que apunte a esta url: https://bit.ly/fcc-relaxing-cat
+
+Finalmente, no olvide dar a su imagen un texto alternativo.
+
+El código de solución lo podemos encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/add-images-to-your-website.html)
+
+### Link to External Pages with Anchor Elements
+
+Puedes usar elementos a (anchor ancla) para vincular a contenido fuera de su página web.
+
+Un elemento a necesita un dirección de destino llamada atributo href. También necesitan texto de anclaje. Aquí un ejemplo.
+
+``` <a href="https://freecodecamp.org">this links to freecodecamp.org</a> ```
+
+Luego, su navegador mostraré el texto _this links to freecodecamp.org_ como un enlace en el que puede hacer clic. Y ese enlace lo llevará a la dirección web  https://www.freecodecamp.org 
+
+Vamos a crear un elemento a que se vincule a http://freecatphotoapp.com y que tengo como texto de anclaje "cat photos".
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/link-to-external-pages-with-anchor-elements.html)
+
+### Link to Internal Sections of a Page with Anchor Elements
+
+Los elementos a (anchor) también se pueden usar para crear enlaces internos para saltar a diferentes secciones dentro de una página web.
+Para crear un enlace interno, asigne el atributo href un símbolo # más el valor del atributo id para el elemento al que se desea vincular internamente, generalmente más abajo en la página.Luego debe agregar el mismo atributo de identificación al elemento al que se está vinculando. Una identificación es un atributo que describe de forma exclusiva un elemento.
+
+A continuación se muestra un ejemplo de un enlace de anclaje interno y su elemento de destino:
+
+```
+<a href="#contacts-header">Contacts</a>
+...
+<h2 id="contacts-header">Contacts</h2>
+```
+
+Cuando los usuarios hacen clic en el enlace Contactos, serán llevados a la sección de la página web con el elemento del encabezado Contactos.
+
+Ahora vamos a trabajar con el siguiente código:
+```
+<h2>CatPhotoApp</h2>
+<main>
+
+  <a href="http://freecatphotoapp.com" target="_blank">cat photos</a>
+
+  <img src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back.">
+
+  <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+  <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+  <p>Meowwww loved it, hated it, loved it, hated it yet spill litter box, scratch at owner, destroy all furniture, especially couch or lay on arms while you're using the keyboard. Missing until dinner time toy mouse squeak roll over. With tail in the air lounge in doorway. Man running from cops stops to pet cats, goes to jail.</p>
+  <p>Intently stare at the same spot poop in the plant pot but kitten is playing with dead mouse. Get video posted to internet for chasing red dot leave fur on owners clothes meow to be let out and mesmerizing birds leave fur on owners clothes or favor packaging over toy so purr for no reason. Meow to be let out play time intently sniff hand run outside as soon as door open yet destroy couch.</p>
+
+</main>
+
+<footer>Copyright Cat Photo App</footer>
+```
+
+Vamos a cambiar nuestro enlace externo a un enlace interno, cambiando el atributo href a "#footer" y el texto de "cat photos" a "Jump to Bottom"
+Eliminamos el atributo target="_blank" de la etiqueta de a, ya que esto hace que el documento vinculado se abra en una nueva pestaña.
+Luego agregue un atributo de identificación con un valor de "footer" al elemento <footer> en la parte inferior de la página.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/link-to-internal-sections-of-a-page-with-anchor-elements.html)
+
+### Nest an Anchor Element within a Paragraph
+
+Puedes anidar enlaces dentro de otros elementos de texto
+
+```<p>
+  Here's a <a target="_blank" href="http://freecodecamp.org"> link to freecodecamp.org</a> for you to follow.
+</p> 
+```
+
+Analicemos el ejemplo: el texto normal está envuelto en el elemento p: `` <p> Here's a ... for you to follow. </p> `` Lo siguiente es el elemento de anclaje a que requiere etiqueta de cierre: `` <a> ... </a> `` target es un atributo de etiqueta de anclaje que especifica dónde abrir el enlace y el valor "_blank" especifica para abrir el enlace en una nueva pestaña, href es un atributo que contiene la dirección URL del enlace:
+`` <a href="http://freecodecamp.org"> ... </a> `` El texto, "link to freecodecamp.org", dentro del elemento llamado anchor text, mostrará un enlace para hacer clic:
+``<a href=" ... ">link to freecodecamp.org</a>`` El resultado final del ejemplo se verá así:
+<p>
+  Here's a <a target="_blank" href="http://freecodecamp.org"> link to freecodecamp.org</a> for you to follow.
+</p>
+
+Ahora anide el elemento a existente dentro de un nuevo elemento p (justo después del elemento principal). El nuevo párrafo debe tener un texto que diga "View more cat photos", donde "cat photos" es un enlace, y el resto del texto es sin formato.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/nest-an-anchor-element-within-a-paragraph.html)
+
+### Make Dead Links Using the Hash Symbol
+
+A veces, desea agregar elementos a , a su sitio web antes de saber dónde se vincularán.
+Esto también es útil cuando está cambiando el comportamiento de un enlace usando JavaScript, del cual aprenderemos más adelante.
+
+Lo que vamos a hacer es: el valor actual del atributo href es un enlace que apunta a "http://freecatphotoapp.com" Reemplazamos el valor del atributo href con un #, también conocido como símbolo hash para crear un enlace muerto. Por ejemplo: `` href="#"``
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/make-dead-links-using-the-hash-symbol.html)
+
+### Turn an Image into a Link
+
+Puedes convertir elementos en enlaces al anidarlos dentro de un elemento a.
+
+Anidemos la imagen del gato dentro de un elemento a. Un ejemplo sería este: `` <a href="#"><img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera."></a> `` 
+
+Recuerde usar # como su propiedad href de un elemento para convertirlo en un enlace muerto.
+Coloque la imagen dentro de un elemento a.
+Una vez que hayas hecho esto, coloca el cursor sobre tu imagen con el cursor. El puntero normal del cursor debe convertirse en el puntero de hacer clic en el enlace. La foto ahora es un enlace.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/turn-an-image-into-a-link.html)
