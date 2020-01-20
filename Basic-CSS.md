@@ -56,6 +56,60 @@ Eliminaremos el atributo de estilo del elemento h2 y en su lugar, crearemos un b
 
 El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-css-selectors-to-style-elements.html)
 
+### Use a CSS Class to Style an Element
+
+Las clases son estilos reutilizables que se pueden agregar a elementos HTML.
+
+Aquí hay un ejemplo de declaración de clase CSS:
+
+```
+<style>
+  .blue-text {
+    color: blue;
+  }
+</style>
+```
+Puede ver que hemos creado una clase CSS llamada texto azul dentro de la etiqueta <style>. Puede aplicar una clase a un elemento HTML como este: `` <h2 class="blue-text">CatPhotoApp</h2>``. Tenga en cuenta que en su elemento de estilo CSS, los nombres de clase comienzan con un punto. En el atributo de clase de los elementos HTML, el nombre de la clase no incluye el punto.
+
+Dentro de su elemento de estilo, cambie el selector h2 a .red-text y actualice el valor de color azul a rojo. Dele a su elemento h2 el atributo de clase con un valor de 'red-text'.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-a-css-class-to-style-an-element.html)
+
+### Style Multiple Elements with a CSS Class
+
+Las clases le permiten usar los mismo estilos CSS en múltiples elementos HTML. Puede ver esto aplicando su clase de texto rojo al primer elemento p.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/style-multiple-elements-with-a-css-class.html)
+
+### Change the Font Size of an Element
+
+El tamaño de fuente se controla mediante la propiedad CSS de font-size, como esta:
+```
+h1 {
+  font-size: 30px;
+}
+```
+Dentro de la misma etiqueta <style> que contiene su clase red-text, cree una entrada para elementos p y configure el tamaños de fuente en 16px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/change-the-font-size-of-an-element.html)
+
+### Set the Font Family of an Element
+
+Puede establecer qué fuente deber usar un elemento, utilizando la propiedad font-family.
+
+Por ejemplo, si deseas establecer la fuente de su elemento h2 en sans-serif, usaría el siguiente CSS:
+
+```
+h2 {
+  font-family: sans-serif;
+}
+```
+
+Haga que todos sus elementos p utilicen la fuente ``monospace``
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/set-the-font-family-of-an-element.html)
+
+### 
 
 
 
