@@ -389,3 +389,56 @@ Aquí hay un ejemplo de una casilla de verificación:
 Agregamos a nuestro formulario un conjunto de tres casillas de verificación. Cada casilla de verificación debe estar anidada dentro de su propio elemento de label. Los tres deberían de compartir el atributo de name de personality.
 
 El código se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/create-a-set-of-checkboxes.html)
+
+
+### Use the value attribute with Radio Buttons and Checkboxes
+
+Cuando se envía un formulario, los datos se envían al servidor e incluyen entradas para las opciones seleccionadas. Las entradas de tipo radio bottom y casilla de verificación informan del atributo de valor.
+
+Por ejemplo:
+
+```
+<label for="indoor"> 
+  <input id="indoor" value="indoor" type="radio" name="indoor-outdoor">Indoor 
+</label>
+<label for="outdoor"> 
+  <input id="outdoor" value="outdoor" type="radio" name="indoor-outdoor">Outdoor 
+</label>
+```
+Aquí tienes dos entradas de radio. Cuando el usuario envía el formulario con la opción de _indoor_ seleccionada, los datos del formulario incluirán la línea: _indoor-outdoor=indoor_. Esto proviene de los atributos name y value de la input _outoor_.
+
+Si omite el atributo de _value_, los datos del formulario enviado utilizan el valor predeterminado, que está activado. En este escenario, si el usuario hizo clic en la opción _indoor_ y envió el formulario, los datos del formulario resultante serían _indoor-outdoor=on_ lo que no es útil. Así el atributo _value_ debe establecerse en algo para identificar la opción.
+
+Le vamos a dar a cada una de las entradas de radio buttons y casilla de verificación el atributo valor. Use el texto de la etiqueta de entrada, en minúscula como el valor del atributo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/use-the-value-attribute-with-radio-buttons-and-checkboxes.html)
+
+### Check Radio Buttons and Checkboxes by Default
+
+Puede configurar una casilla de verificación o un botón de opción marcada de manera por defecto, utilizando el atributo _checked_.
+
+Para hacer esto, simplemente agregue la palabra _checked_ al interior de un elemento de entrada. Por ejemplo: 
+``<input type="radio" name="test-name" checked>``
+
+Configuraremos el primer botón y la primera casilla de verificación para que ambos estén marcado de forma predeterminada.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/check-radio-buttons-and-checkboxes-by-default.html)
+
+### Nest Many Elements within a Single div Element
+
+El elemento ``div`` también conocido como elemento de división, es un contenedor de propósito general para otros elementos.
+
+El elemento ``div`` es probablemente el elemento HTML más usado de todos.
+
+Al igual que cualquier otro elemento que no se auto cierra, puede abrir un elemento div con ``<div>`` y cerrarlo con ``</div>.
+
+
+Vamos a anidar "Things cats love" y "Things cats hate", en un sólo elemento div.
+
+Sugerencia: intente colocar su etiqueta div de apertura sobre su elemento p "Things cats love" y su etiqueta de cierre después de la etiqueta ol de cierre para que ambas listas estén dentro de un div.
+
+El código con la solución lo puedes encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/nest-many-elements-within-a-single-div-element.html)
+
+
+
+
