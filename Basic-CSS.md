@@ -17,6 +17,44 @@ Hay tres formas principales de aplicar el estilo CSS. Puede aplicar estilos en l
 
 En esta sección, verá cómo agregar estilos CSS a los elementos de su CatPhotoApp puede cambiarlo de texto simple a algo más.
 
+### Basic CSS: Change the Color of Text
+
+Ahora cambiemos el color de algunos de nuestros textos. Podemos hacer esto cambiando el style de su elemento h2. La propiedad responsable del color del texto es ``color`` que es una propiedad de style.
+
+Así es como establecería el color de texto de su elemento h2 en azul:
+``<h2 style="color: blue;">CatPhotoApp</h2>``
+
+Tenga en cuenta que es una buena práctica finalizar las declaraciones de style en la linea con ;.
+
+Cambiamos el color del elemento h2 a rojo.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/change-the-color-of-text.html)
+
+### Use CSS Selectors to Style Elements
+
+Con CSS, hay cientos de propiedades de CSS que puede usar para cambiar la apariencia de un elemento en su página.
+
+Cuando ingresó ``<h2 style="color: red;">CatPhotoApp</h2>``, estaba diseñando ese elemento h2 individual con CSS en línea, que significa hojas de estilo en cascada.
+
+Esa es un forma de especificar el estilo de un elemento, pero hay una mejor manera de aplicar CSS. En la parte superior de su código, cree un bloque de style como este:
+```
+<style>
+</style>
+```
+Dentro de ese bloque de estilo, puede crear un selector CSS para todos los elementos h2. Por ejemplo, si desea que todos los elementos de h2 sean rojos, agregaría una regla de estilo similar a esta:
+```
+<style>
+  h2 {
+    color: red;
+  }
+</style>
+```
+
+Tenga en cuenta que es importante tener llaves de apertura y cierre alrededor de las reglas de estilo de cada elemento. También debe asegurarse de que la definición de estilo de su elemento esté entre las etiquetas de estilo de apertura y cierre.Finalmente asegúrese de agregar un punto y coma al final de cada una de las reglas de estilo de su elemento.
+
+Eliminaremos el atributo de estilo del elemento h2 y en su lugar, crearemos un bloque de style CSS. Agregaremos lo necesario para convertir todos los elementos h2 en azules.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-css-selectors-to-style-elements.html)
 
 
 
