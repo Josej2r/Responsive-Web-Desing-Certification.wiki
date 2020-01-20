@@ -440,5 +440,55 @@ Sugerencia: intente colocar su etiqueta div de apertura sobre su elemento p "Thi
 El código con la solución lo puedes encontrar aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/nest-many-elements-within-a-single-div-element.html)
 
 
+### Declare the Doctype of an HTML Document 
+
+Los desafíos hasta ahora han cubierto elementos HTML específicos y sus usos. Sin embargo, hay algunos elementos que le dan estructura general a su página y deben incluirse en cada documento HTML.
+
+En la parte superior de su documento, debe decirle al navegador qué versión de HTML está utilizando su página. HTML es un lenguaje en evolución y se actualiza regularmente. La mayoría de los principales navegadores admiten la última especificación, que es HTML5. Sin embargo, las páginas web más antiguas pueden usar versiones anteriores del idioma.
+
+Le proporciona esta información al navegador agregando la etiqueta ``<!DOCTYPE ...>`` en la primera línea, donde la parte ``...`` es la versión de HTML. Para HTML5, utiliza `` <!DOCTYPE html>``.
+
+El ``!`` y ``DOCTYPE`` en mayúscula es importante, especialmente para navegadores antiguos. El ``html`` no distingue entre mayúsculas y minúsculas.
+
+
+A partir de ahora, el resto de su código HTML debe estar envuelto en etiquetas html. La apertura ``<html>`` va directamente debajo de de la línea `` <!DOCTYPE html>``, y el cierre ``</html>`` va al final de página.
+
+Aquí hay un ejemplo de la estructura de una página:
+
+```
+<!DOCTYPE html>
+<html>
+  <!-- Your HTML code goes here -->
+</html>
+```
+
+Agregaremos una etiqueta DOCTYPE para HTML5 en la parte superior del documento HTML en blanco en el editor de código. Debajo de él, agregue etiquetas html de apertura y cierre, que se envuelven alrededor de un elemento h1. El encabezado puede incluir cualquier texto.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/declare-the-doctype-of-an-html-document.html)
+
+### Define the Head and Body of an HTML Document
+
+Puede agregar otro nivel de organización en su documento HTML dentro de las etiquetas html con los elementos `` head`` y `` body``. Cualquier marcado con información sobre su página iría a la etiqueta ``head``.Luego cualquier marcado con el contenido de la página (lo que se muestra para un usuario) iría a la etiqueta del cuerpo.
+
+Los elementos de metadatos, como ``link``, ``meta` y ``style`` generalmente van dentro del elemento de ``head``.
+
+Aquí un ejemplo del diseño de una página:
+
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- metadata elements -->
+  </head>
+  <body>
+    <!-- page contents -->
+  </body>
+</html>
+```
+
+Editaremos el marcado para que haya una ``head`` y un ``body``. El elemento ``head`` solo debe incluir el ``title``, y el ``body`` los elementos ``h1`` y ``p``.
+
+El código con la solución lo encontramos aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_HTML/define-the-head-and-body-of-an-html-document.html)
+
 
 
