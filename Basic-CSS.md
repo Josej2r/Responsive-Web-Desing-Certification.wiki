@@ -349,11 +349,46 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Add Different Padding to Each Side of an Element
 
+A veces querrás personalizar un elemento para que tenga diferentes cantidades de relleno en cada uno de sus lados.
 
+CSS le permite controlar el relleno de los cuatro lados individuales de un elemento con las propiedades padding-top, padding-right, padding-bottom y padding-left.
 
+Dale a la caja azul un padding de 40px en su lado superior e izquierdo, pero solo 20px en su lado inferior y derecho.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/add-different-padding-to-each-side-of-an-element.html)
 
+### Add Different Margins to Each Side of an Element
 
+A veces querrás personalizar un elemento para que tenga un margin diferente en cada uno de sus lados.
+
+CSS le permite controlar el margin de los cuatro lados individuales de un elemento con las propiedades margin-top, margin-rigth, margin-bottom y margin-left.
+
+Dale a la caja azul un margen de 40px en su lado superior e izquierdo, pero solo 20px en su lado inferior y derecho.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/add-different-margins-to-each-side-of-an-element.html)
+
+### Use Clockwise Notation to Specify the Padding of an Element
+
+En lugar de especificar individualmente las propiedades padding-top, padding-rigth, padding-bottom y padding-left de un elemento, puede especificarlas todas en una línea, de esta manera:
+`` padding: 10px 20px 10px 20px;``
+
+Estos cuatro valores funcionan como un reloj: top, right, bottom, left, y producirán el mismo resultado exacto que usar las instrucciones de relleno específicas para cada lado.
+
+Use la notación en sentido horario para dar a la clase .blue-box un relleno de 40px arriba e izquierdo, pero solo 20px en su lado inferior y derecho.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-clockwise-notation-to-specify-the-padding-of-an-element.html)
+
+### Use Clockwise Notation to Specify the Margin of an Element
+
+Intentemos esto nuevamente, pero con margin esta vez.
+
+En lugar de especificar las propiedades de margin-top, margin-right, margin-bottom y margin-left de un elemento individualmente, puede especificarlas todas en una línea, como está: `` margin: 10px 20px 10px 20px;``
+
+Estos cuatro valores funcionan como un reloj: top, right, bottom, left y producirán exactamente el mismo resultado que usar las instrucciones de margin específicas del lado.
+
+Use la notación en sentido horario para dar al elemento con clase blue-box un margen de 40px en su lado superior e izquierdo, pero solo 20px en su lado inferior y derecho.
+
+El código con la solución lo encontramos aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-clockwise-notation-to-specify-the-margin-of-an-element.html)
 
 
 
