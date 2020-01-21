@@ -276,7 +276,7 @@ Tres propiedades importantes controlan el espacio que rodea cada elemento HTML: 
 
 El padding de un elemento controla la cantidad de espacio entre el contenido del elemento y border.
 
-
+```
 <style>
   .injected-text {
     margin-bottom: -25px;
@@ -313,13 +313,41 @@ El padding de un elemento controla la cantidad de espacio entre el contenido del
   <h5 class="box red-box">padding</h5>
   <h5 class="box blue-box">padding</h5>
 </div>
-
+```
 
 Aquí, podemos ver el cuadro azul y el cuadro rojo están anidados dentro del cuadro amarillo. Tenga en cuenta que el cuadro rojo tiene más relleno que el cuadro azul.
 
 Cuando aumenta el relleno del cuadro azul, aumentará la distancia (padding) entre el texto y el border que lo rodea.
 
+Cambia el relleno de tu cuadro azul para que coincida con el del cuadro rojo.
 
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/adjust-the-padding-of-an-element.html)
+
+### Adjust the Margin of an Element 
+
+El elemento margin de un elemento controlo la cantidad de espacio entre el borde de un elemento y los elementos circundantes.
+
+Aquí, podemos ver el cuadro azul y el cuadro rojo estan anidados dentro del cuadro amarillo. Tenga en cuenta que el cuadro rojo tiene un margen mayor que el cuadro azul, lo que hace que parezca más pequeño.
+
+Cuando aumenta el margen del cuadro azul, aumentará la distancia entre su borde y los elemento circundantes.
+
+Cambie el margen del cuadro azul para que coincida con el del cuadro rojo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/adjust-the-margin-of-an-element.html)
+
+### Add a Negative Margin to an Element
+
+El margen de un elemento controla la cantidad de espacio entre el borde de un elemento y los elementos circundantes.
+
+Si establece el margen de un elemento en un valor negativo el elemento crecerá más.
+
+Intente establecer el margen en un valor negativo, como el cuadro rojo. 
+
+Cambie el margen del cuadro azul a -15px, para que ocupe todo el ancho horizontal del cuadro amarillo que lo rodea.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/add-a-negative-margin-to-an-element.html)
+
+### Add Different Padding to Each Side of an Element
 
 
 
