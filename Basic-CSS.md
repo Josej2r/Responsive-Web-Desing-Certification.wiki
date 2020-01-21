@@ -109,7 +109,225 @@ Haga que todos sus elementos p utilicen la fuente ``monospace``
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/set-the-font-family-of-an-element.html)
 
-### 
+### Import a Google Font
+
+Además de especificar fuentes comunes que se encuentran en la mayoría de los sistemas operativos, también podemos especificar fuentes web personalizadas no estándar para su uso en nuestro sitio web. Hay muchas fuentes en Internet. Para este ejemplo, nos centraremos en la biblioteca de fuentes de Google.
+[Google Fonts](https://fonts.google.com/) es una biblioteca gratuita de fuentes web que puede usar en su CSS haciendo referencia a la URL fuente.
+
+Entonces, sigamos importando y aplicando una fuente de Google (tenga en cuenta que si Google está bloqueado en su país, deberá de saltar este desafío).
+
+Para importar una fuente de Google, puede copiar la URL de la fuente de la biblioteca de Google y luego pegarla en su HTML. Para este desafío, importaremos la fuente Lobster. Para hacer esto, copie el siguiente fragmento de código (antes del elemento de style de apertura):
+
+``<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">``
+
+Ahora puede usar la fuente Lobster en su CSS usando Lobster como FAMILY_NAME como en el siguiente ejemplo:
+
+``font-family: FAMILY_NAME, GENERIC_NAME;.``
+
+GENERIC_NAME es opcional y es una fuente alternativa en caso de que la otra fuente especifica no esté disponible. Esto está cubierto en el próximo desafío.
+
+Los FAMILY_NAME distinguen entre mayúsculas y minúsculas y deben incluir entre comillas si hay un espacio en el nombre. Por ejemplo, necesita comillas para usar la fuente "Open Sans", pero o para usar la fuente Lobster.
+
+Crearemos una regla CSS para font-family que use la fuente Lobster y asegúrese de que se aplicará a su elemento h2.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/import-a-google-font.html)
+
+### Specify How Fonts Should Degrade
+
+Hay varias fuentes predeterminadas que están disponibles en todos los navegadores. Estas familias de fuentes genéricas incluyen _monospace_, _serif_ y _sans-serif_.
+
+Cuando una fuente no está disponible, puede indicarle al navegador que se "degrade" a otra fuente.
+
+Por ejemplo, si desea que un elemento use la fuente Helvetica, pero se degrada a la fuente sans-serif cuando Helvetica no está disponible, debe especificarlo de la siguiente manera:
+
+```
+p {
+  font-family: Helvetica, sans-serif;
+}
+```
+Los nombres de familia de fuentes genéricas no distinguen entre mayúsculas y minúsculas. Además, no necesitan comillas porque son palabras clave de CSS.
+
+Para comenzar, aplique la fuente monospace al elemento h2, de modo que ahora tenga dos fuentes: Lobster y monospace.
+
+En el último desafío, importó la fuente Lobster usando la etiqueta de enlace. Ahora comente esa importación de la fuente Lobster (usando los comentarios HTML que aprendió antes) de Google Fonts para que ya no esté disponible. Observe cómo su elemento h2 se degrada a la fuente monospace.
+
+Nota: Si tiene la fuente Lobster instalada en su computadora, no verá la degradación porque su navegador puede encontrar la fuente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/specify-how-fonts-should-degrade.html)
+
+### Size Your ImagesPassed
+
+CSS tiene una propiedad llamada width que controla el ancho de un elemento. Al igual que con las fuentes, usaremos px(píxeles) para especificar el ancho de la imagen.
+
+Por ejemplo, si quisiéramos crear una clase CSS llamada _larger-image_ que diera a los elementos HTML un ancho de 500px, usaríamos:
+
+```
+<style>
+  .larger-image {
+    width: 500px;
+  }
+</style>
+```
+Crearemos una clase llamada _smaller-image_ y úsela para cambiar el tamaño de la imagen de modo que solo tenga 100px de ancho.
+
+Nota: Debido a las diferencias de implementación del navegador, es posible que deba esta al 100% de zoom para pasar las pruebas en este desafío.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/size-your-images.html)
+
+### Add Borders Around Your Elements 
+
+Los bordes CSS, tienen propiedades como style, color y width.
+
+Por ejemplo, si quisiéramos crear un borde rojo de 5px alrededor de un elemento HTML, podríamos usar esta clase:
+
+```
+<style>
+  .thin-red-border {
+    border-color: red;
+    border-width: 5px;
+    border-style: solid;
+  }
+</style>
+```
+Crea una clase llamada _thinck-gree-border_. Esta clase debe agregar un borde verde sólido de 10px alrededor de un elemento HTML. La aplicaremos a la foto del gato.
+
+Recuerde que puede aplicar varias clases a un elemento utilizando su atributo class, separando cada nombre de clase por un espacio.Por ejemplo:
+
+``<img class="class1 class2">`` 
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/add-borders-around-your-elements.html)
+
+### Add Rounded Corners with border-radius
+
+Tu foto de gato actualmente tiene las esquinas afiladas. Podemos redondear estas esquinas con la propiedad CSS llamada border-radius.
+
+Puede especificar un radio de borde con píxeles. Dale a tu foto de gato un radio de borde de 10px.
+
+Nota: Este desafío permite múltiples soluciones posibles. Por ejemplo, puede agregar border-radius a la clase .thick-green-border o a la clase .smaller-image.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/add-rounded-corners-with-border-radius.html)
+
+### Make Circular Images with a border-radius
+
+Además de los píxeles, también puede especificar el radio del borde utilizando un porcentaje.
+
+Dale a tu foto de gato un radio de border-radius del 50%.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/make-circular-images-with-a-border-radius.html)
+
+### Give a Background Color to a div Element
+
+Puede establecer el color de fondo de un elemento con la propiedad de background-color.
+
+Por ejemplo, si desea que el color de fondo de un elemento sea verde, lo colocaría dentro de su elemento style:
+
+```
+.green-background {
+  background-color: green;
+}
+```
+
+Crea una clase llamada _silver-background_ con el color de fondo silver. Asigna esta clase a tu elemento div.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/give-a-background-color-to-a-div-element.html)
+
+### Set the id of an Element
+
+Además de las clases, cada elemento HTML también puede tener un atributo id.
+
+El uso de atributos de identificación tiene varios beneficios: puede usar una identificación para diseñar un solo elemento y luego aprenderá que puede usarlos para seleccionar y modificar elementos específicos con JavaScript.
+
+Los atributos de identificación deben ser únicos. Los navegadores no harán cumplir esto, pero es una práctica muy recomendada ampliamente aceptada. Por lo tanto, no le dé a mas de un elemento el mismo atributo de identificación.
+
+Aquí hay un ejemplo de cómo le da a su elemento h2 la identificación de cat-photo-app:
+
+``<h2 id="cat-photo-app">``
+
+Dale a su elemento form el id cat-photo-form
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/set-the-id-of-an-element.html)
+
+### Use an id Attribute to Style an Element
+
+Una cosa interesante sobre los atributos de identificación es que, al igual que las clases, puedes diseñarlos usando CSS.
+
+Sin embargo, una identificación no es reutilizable y solo debe aplicarse a un elemento. Un id también tiene una especificidad (importancia) más alta que una clase, por lo que si ambos se aplican al mismo elemento y tienen estilos en conflicto, se aplicarán los estilos del id.
+
+Aquí hay un ejemplo de cómo puede tomar su elemento con el atributo id de cat-photo-element y darle el color de fondo verde. En tu elemento de estilo:
+
+```
+#cat-photo-element {
+  background-color: green;
+}
+```
+Tenga en cuenta que dentro de su elemento de estilo, siempre hace referencia a clases poniendo un . delante de sus nombres. Siempre hace referencia a los identificadores poniendo un # delante de sus nombres.
+
+Intenta darle a tu formulario, que ahora tiene el atributo id de cat-photo-form, un fondo verde.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-an-id-attribute-to-style-an-element.html)
+
+### Adjust the Padding of an Element
+
+Ahora dejemos de lado nuestra aplicación Cat Photo por un momento y aprendemos más sobre cómo diseñar HTML.
+
+Es posible, que ya haya notado esto, pero todos los elementos HTML son esencialmente pequeños rectángulos.
+
+Tres propiedades importantes controlan el espacio que rodea cada elemento HTML: padding(relleno), margin(margen) y border(borde).
+
+El padding de un elemento controla la cantidad de espacio entre el contenido del elemento y border.
+
+
+<style>
+  .injected-text {
+    margin-bottom: -25px;
+    text-align: center;
+  }
+
+  .box {
+    border-style: solid;
+    border-color: black;
+    border-width: 5px;
+    text-align: center;
+  }
+
+  .yellow-box {
+    background-color: yellow;
+    padding: 10px;
+  }
+
+  .red-box {
+    background-color: crimson;
+    color: #fff;
+    padding: 20px;
+  }
+
+  .blue-box {
+    background-color: blue;
+    color: #fff;
+    padding: 10px;
+  }
+</style>
+<h5 class="injected-text">margin</h5>
+
+<div class="box yellow-box">
+  <h5 class="box red-box">padding</h5>
+  <h5 class="box blue-box">padding</h5>
+</div>
+
+
+Aquí, podemos ver el cuadro azul y el cuadro rojo están anidados dentro del cuadro amarillo. Tenga en cuenta que el cuadro rojo tiene más relleno que el cuadro azul.
+
+Cuando aumenta el relleno del cuadro azul, aumentará la distancia (padding) entre el texto y el border que lo rodea.
+
+
+
+
+
+
+
+
+
+
 
 
 
