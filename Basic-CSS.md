@@ -455,6 +455,19 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Prioritize One Style Over Another
 
+A veces, sus elementos HTML recibirán múltiples estilos que entran en conflicto entre si.
+
+Por ejemplo, su elemento h1 no puede ser verde y rosa al mismo tiempo. 
+
+Veamos qué sucede cuando creamos una clase que hace que el texto sea rosa y luego o aplicamos a un elemento. ¿Nuestra clase anulará el color del elemento body que es verde?
+
+Cree una clase CSS llamada pink-text que le dé un color rosa al elemento. Dale al elemento h1 la clase pink-text.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/prioritize-one-style-over-another.html)
+
+Sí se cambia el color, porque el orden de aplicar los estilos es en cascada, por tanto, como lo último que se encuentra antes de mostrar el texto Hello World es la llamada a la clase que pone el texto rosa, por tanto se pone rosa el texto.
+
+### Override Styles in Subsequent CSS
 
 
 
