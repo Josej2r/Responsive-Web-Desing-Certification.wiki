@@ -390,6 +390,77 @@ Use la notación en sentido horario para dar al elemento con clase blue-box un m
 
 El código con la solución lo encontramos aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-clockwise-notation-to-specify-the-margin-of-an-element.html)
 
+### Use Attribute Selectors to Style Elements
+
+Hemos estado agregando atributo de id o class a elementos que deseas diseñar especificamente. Estas se conocen como identificadores y selectores de clase. Hay otros selectores CSS que puede usar para seleccionar grupos personalizados de elementos para diseñar.
+
+Saquemos nuevamente CatPhotoApp para practicar el uso de selectores CSS.
+
+Para este desafío, utilizará el selector de atributos [ attr=value] para diseñar las casillas de verificación en CatPhotoApp. Este selector coincide y diseña elementos con un valor de atributo específico. Por ejemplo, el siguiente código cambia los márgenes de todos los elementos con el  atributo _type_ y el valor correspondiente de _radio_:
+
+```
+[type='radio'] {
+  margin: 20px 0px 20px 0px;
+}
+```
+Con el selector de atributo type, intente dar a las casillas de verificación en CatPhotoApp un margen superior de 10px y un margen inferior de 15px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-attribute-selectors-to-style-elements.html)
+
+### Understand Absolute versus Relative Units
+
+Los últimos desafíos establecen el margen o relleno de un elemento con píxeles. Los píxeles son un tipo de unidad de longitud, que es lo que le dice al navegador cómo dimensionar o espaciar un elemento. Además de px, CSS tiene varias opciones de unidades de longitud diferentes que puede usar.
+
+Los dos tipos principales de unidades de longitud son absolutas y relativos. Las unidades absolutas se unen a las unidades físicas de longitud. Por ejemplo, in y mm que se refieren a pulgadas y milímetros, respectivamente. Las unidades de longitud absoluta se aproximan a la medición real en una pantalla, pero existen algunas diferencias según la resolución de la pantalla.
+
+Las unidades relativas, como _em_ o _rem_ son relativas a otro valor de longitud. Por ejemplo, em se basa en el tamaño de la fuente de un elemento. Si lo usa para establecer la propiedad de tamaños de fuente en sí, es relativo al tamaño de fuente del elemento primario.
+
+Nota: Hay varias opciones de unidades relativas que están vinculadas al tamaño de la ventana gráfica. Están cubiertos en la sección Responsive Web Desing Principles.
+
+Agregue una propiedad de padding al elemento con el cuadro rojo de clase y configúrelo en 1.5em.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/understand-absolute-versus-relative-units.html)
+
+### Style the HTML Body Element
+
+Ahora comencemos de nuevo y hablemos sobre la herencia en CSS.
+
+Cada página HTML tiene un elemento body.
+
+Podemos demostrar que el elemento del cuerpo existe dándole un color de fondo negro.
+
+Nosotros podemos hacer agregando lo siguiente a nuestro elemento style:
+
+```
+body {
+  background-color: black;
+}
+```
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/style-the-html-body-element.html)
+
+
+### Inherit Styles from the Body Element
+
+Ahora hemos demostrado que cada página HTML tiene un elemento de cuerpo, y que su elemento de body también se puede diseñar con CSS.
+
+Recuerde, puede diseñar su elemento de cuerpo como cualquier otro elemento HTML, y todos los demás elementos heredarán los de estilos de su elemento cuerpo.
+
+Primero, crea un elemento h1 con el texto Hello World.
+
+Luego, demos a todos los elementos de su página el color verde agregando color:green, a la declaración de estilo de su elemento cuerpo.
+
+Finalmente, dele a su elemento body el font-family de monospace, a la declaración de estilo de su elemento del cuerpo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/inherit-styles-from-the-body-element.html)
+
+### Prioritize One Style Over Another
+
+
+
+
+
+
+
 
 
 
