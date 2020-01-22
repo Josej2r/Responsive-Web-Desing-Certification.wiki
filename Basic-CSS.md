@@ -679,6 +679,48 @@ En código con la solución se encuentra aquí.[Download](https://github.com/Jos
 
 ### Improve Compatibility with Browser Fallbacks
 
+Cuando trabaje con CSS, es probable que se encuentre con problemas de compatibilidad del navegador en algún momento es por eso que es importante proporcionar retrocesos del navegador para evitar posibles problemas.
+
+Cuando su navegador analiza el CSS de una página web, ignora las propiedades que no reconoce o no admite. Por ejemplo, si usa una variable CSS para asignar un color de fondo en un sitio, Internet Explorer ignorará el color de fondo porque no admite variables CSS. En ese caso, el navegador usará cualquier valor que tenga para esa propiedad. Si no puede encontrar ningún otro valor establecido para esa propiedad, volverá al valor predeterminado, generalmente no es ideal.
+
+Esto significa que si deseas proporcionar un respaldo del navegador, es tan fácil como proporcionar otro valor más ampliamente compatible inmediatamente antes de su declaración. De esa manera, un navegador más antiguo tendrá algo en que recurrir, mientras que un navegador más nuevo interpretará cualquier declaración que venga más tarde en la cascada.
+
+Parece que se está utilizando una variable para establecer el color de fondo de la clase .red-box. Mejoremos la compatibilidad de nuestro navegador agregando otra declaración existente y establezcamos su valor en rojo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/improve-compatibility-with-browser-fallbacks.html)
+
+### Inherit CSS Variables
+
+Cuando crea una variable, está disponible para su uso dentro del selector en el que la crea. También está disponible en cualquiera de los descendientes de ese selector. Esto sucede porque las variables CSS se heredan, al igual que las propiedades ordinarias.
+
+Para hacer uso de la herencia, las variables CSS a menudo se definen en el elemento _:root_.
+
+_:root_ es un selector de pseudo-clase que coincide con el elemento raíz del documento, generalmente el elemento html. Al crear sus variables en :root, estarán disponibles globalmente y se puede acceder desde cualquier otro selector en la hoja de estilo.
+
+Defina una variable llamada --penguin-belly en el :root y dele el valor de rosa. Luego puede ver que la variables se hereda y que todos los elementos secundarios que la utilizan obtienen fondos de color rosa. 
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/inherit-css-variables.html)
+
+### Change a variable for a specific area
+
+Cuando cree sus variables en :root, establecerán el valor de esa variable para toda la página.
+
+Luego puedes sobrecribir estas variables configurándolas nuevamente dentro de un elemento específico.
+
+Cambia el valor de --penguin-belly a blanco en la clase penguin.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/change-a-variable-for-a-specific-area.html)
+
+### Use a media query to change a variable
+
+Las variables CSS pueden simplificar la forma en que usa las consultas de medios.
+
+Por ejemplo, cuando su pantalla es más pequeña o más grande que el punto de interrupción de la consulta de medios, puede cambiar el valor de una variable y aplicará su estilo donde sea que se use.
+
+En el selector :root la consulta media query, cambielo para que se redefina el tamaño de la matriz y se le asigne un valor de 200px. Además, redefina --penguin-skin y dele un valor de negro. Luego, cambie el tamaño de la vista previa para ver este cambio en accion.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-a-media-query-to-change-a-variable.html)
+
 
 
 
