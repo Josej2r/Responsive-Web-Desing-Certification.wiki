@@ -469,6 +469,186 @@ Sí se cambia el color, porque el orden de aplicar los estilos es en cascada, po
 
 ### Override Styles in Subsequent CSS
 
+¡Nuestra clase de de "texto rosa" anuló la declaración de CSS de nuestro elemento body! 
+
+Acabamos de demostrar que nuestras clases anularán del CSS del elemento del cuerpo. Entonces, la siguiente pregunta lógica es, ¿qué podemos hacer para anular nuestra clase de texto rosa?
+
+Cree una clase CSS adicional llamado blue-text que le de a un elemento el color azul. Asegúrese de que esté debajo de su declaración de clase pink-text.
+
+Aplique la clase de blue-text a su elemento h1 además de su clase pink-text y veamos cuál gana.
+
+La aplicación de múltiples atributo de clase a un elemento HTML se realiza con un espacio entre ellos como este:
+`` class="class1 class2"`` 
+
+Nota: No importa en qué orden se enumeren las clases en el elemento HTML.
+
+Sin embargo, el orden de las declaraciones de clase en la sección style es lo importante. La segunda declaración siempre tendrá prioridad sobre la primera. Debido a que .blue-text se declara segundo, anula los atributos de .pink-text.
+
+El texto con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/override-styles-in-subsequent-css.html)
+
+### Override Class Declarations by Styling ID Attributes
+
+Acabamos de demostrar que los navegadores leen CSS de arriba a abajo en el orden de su declaración. Eso significa que, en caso de conflicto, el navegador utilizará la declaración CSS que haya pasado última. Tenga en cuenta que si incluso hubiéramos puesto blue-text antes que pink-text en la clases de nuestro elemento h1, aun se vería el orden de la declaración y no el orden de su uso.
+
+Pero aún no hemos terminado. Hay otras formas en que puede anular CSS.¿recuerdas los atributos de identificación?
+
+Anulemos sus clases de texto, y hagamos que su elemento h1 se naranja, dándole una identificación y luego estilizando esa identificación. 
+
+Dele a su elemento h1 el atributo de orange-text. Recuerde, que los estilos de identificación se ven así:
+
+```
+#brown-text {
+  color: brown;
+}
+```
+Nota: No importa si declara este CSS encima o debajo de la clase de texto rosa, ya que el atributo id siempre tendrá prioridad.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/override-class-declarations-by-styling-id-attributes.html)
+
+### Override Class Declarations with Inline Styles
+
+Por lo tanto, hemos demostrado que las declaraciones de id anulan las declaraciones de clase, independientemente de dónde se declaren en el elemento de estilo CSS.
+
+Hay otras formas en que puede anular CSS. ¿Recuerdas los estilos en línea?
+
+Use un estilo en línea para tratar de hacer que nuestro elemento h1 sea blanco. Recuerde, en los estilos de línea se ve así:
+
+``<h1 style="color: green;">``
+
+Deje las clases de texto azul y rosa en su elemento h1.
+
+El código con la solución esta aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/override-class-declarations-with-inline-styles.html)
+
+### Override All Other Styles by using Important
+
+¡Hurra! Acamos de demostrar que los elementos estilos en línea anularán todas las declaraciones CSS en su elemento de estilo.
+
+Pero espera. Hay una ultima forma de anular CSS. Este es el método más poderos de todos. Pero antes de hacerlo, hablemos sobre por qué querrías anular CSS.
+
+En muchas situaciones, usará bibliotecas CSS. Estos pueden anular accidentalmente su propio CSS. Por lo tanto, cuando necesite asegurarse de que un elemento tenga CSS específico, ¡puede usarlo!.
+
+Volvamos a nuestra declaración de clase pink-text. Recuerda que nuestra clase fue anulada por las siguientes declaraciones de identificación y estilos en línea.
+
+Agreguemos la palabra _!important_ a la declaración de color de su elemento  en pink-text, para asegurarnos al 100% de que su elemento h1 será rosa. 
+
+Un ejemplo de cómo hacer esto es:
+
+`` color: red !important;``
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/override-all-other-styles-by-using-important.html)
+
+### Use Hex Code for Specific Colors
+
+¿Sabías que hay otras formas de representar colores en CSS?. Una de estas formar se llama código hexadecimal o código hexadecimal para abreviar.
+
+Usualmente usamos decimales, o números de base 10, que usan los símbolos de 0 a 9 para cada dígito. Los hexadecimales son número de base 16. Esto significa que usa dieciséis símbolos distintos. Al igual que los decimales, los símbolos de 0-9 representan los valores de cero a nueve. Entonces A, B, C, D, E, F representan los valores de diez a quince. En total de 0 a F puede representar un dígito hezadecimal, lo que nos da un total de 16 valore posibles. Puede encontrar más información sobre número [hexadecimales](https://en.wikipedia.org/wiki/Hexadecimal)
+
+En CSS, podemos usar 6 dígitos hexadecimales para representar colores, dos para los componenentes rojo (R), verde(G) y azul(B). Por ejemplo, #000000 es negro y también es el valor más bajo posible. Puede encontrar más información sobre el sistema RGB de colores [aquí](https://en.wikipedia.org/wiki/RGB_color_model).
+
+```
+body {
+  color: #000000;
+}
+```
+Remplace la palabra black en el color de fondo del elemento body por su representación de código hexadecimal, #000000.
+
+El código con la solución se encuentra aquí [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-hex-code-for-specific-colors.html)
+
+### Use Hex Code to Mix Colors
+
+Para revisar, los códigos hexadecimales usan 6 dígitos para representar colores, dos para rojo, dos para verde y dos para azul.
+
+De estos tres colores puros, podemos variar las cantidades de cada uno para crear más de 16 millones de otros colores.
+
+Por ejemplo, el naranja es rojo puro, mezclado con algo de verde y sin azul. El código sería #FFA500.
+
+El dígito 0 es el número más bajo en el código hexadecimal y representa una ausencia total de color.
+
+El dígito F el número más alto en el código hex y representa el máximo brillo posible.
+
+Remplace el color en palabras de style, por sus códigos hex correctos.
+
+* Dodger Blue -> #1E90FF
+* Green -> #00FF00
+* Orange -> #FFA500
+* Red -> #FF0000
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-hex-code-to-mix-colors.html)
+
+### Use Abbreviated Hex Code
+
+Muchas personas se sientes abrumadas por las posibilidades de más de 16 millones de colores. Y es difícil recordad el código hexadecimal. Afortunadamente, puedes acortarlo.
+
+Por ejemplo, el código hexadecimal rojo #FF00000 se puede acortar a #F00. Esta forma abreviada da un dígito para cada color principal.
+
+Esto reduce el número total de colores posibles a alrededor de 4000. Pero los navegadores interpretarán #FF0000 y #F00 como el mismo color.
+
+Adelante, intente usar los códigos hexadecimales abreviados para colorear los elementos correctos.
+* cyan #0FF
+* green #0F0
+* red #F00
+* fuchsia #F0F
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-abbreviated-hex-code.html)
+
+### Use RGB values to Color Elements
+
+Otra forma de representar colores en CSS es mediante el uso de valores RGB.
+
+El valor RGB para el negro se ve así: `` rgb(0, 0, 0)``
+
+El valor RGB para el blanco se ve así: `` rgb(255, 255, 255)``
+
+En lugar de usar seis dígitos hexadecimales como lo hace con el código hexadecimal, con RGB espcifica el brillo de cada color un número entre 0 y 255.
+
+Si hace los cálculos, los dos dígitos para un color equivalen a 16 veces 16, lo que nos da 256 valores totales. Entonces, RGB, que comienza a contar desde cero, tiene exactamente el mismo número de valore posibles que el código hexadecimal.
+
+Aquí hay un ejemplo de cómo cambiaría el fondo del cuerpo a naranja usando su código RGB.
+
+```
+body {
+  background-color: rgb(255, 165, 0);
+}
+```
+Reemplacemos el código hexadecimal en el color de fondo de nuestro elemento del cuerpo con el valor RGB para negro: rgb(0, 0, 0).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-rgb-values-to-color-elements.html)
+
+### Use RGB to Mix Colors
+
+Al igual que con el código hexadecimal, puede mezclar colores en RGB utilizando combinaciones de diferentes valores.
+
+Reemplace los códigos hexadecimales en nuestro elemento style con sus valores RGB.
+
+* blue -> rgb(0, 0, 255)
+* red -> rgb(255, 0, 0)
+* orchid -> rgb(218, 112, 214)
+* sienna -> rgb (160, 82, 45)
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-rgb-to-mix-colors.html)
+
+### Use CSS Variables to change several elements at once
+
+Las _Variables_ CSS son una forma poderosa de cambiar muchas propiedades de estilo CSS a la vez cambiando solo un valor.
+
+Siga las instrucciones a continuación para ver cómo cambiar solo tres valores puede cambiar el estilo de muchos elementos.
+
+En la clase _penguin_ cambie el valor negro a gris, y el valor gris a blanco y el valor amarillo a naranja.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-css-variables-to-change-several-elements-at-once.html)
+
+### Create a custom CSS Variable
+
+
+
+
+
+
+
+
+
+
+
 
 
 
