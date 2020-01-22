@@ -639,6 +639,46 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Create a custom CSS Variable
 
+Para crear una variable CSS, solo necesita asignarle un nombre con dos guiones y asignarle un valor como este:
+
+``--penguin-skin: gray;``
+
+Esto creará una variable llamada _--penguin-skin_ y le asignará el valor de gris. Ahora puede usar esa variable en otra parte de su CSS para cambiar el valor de otros elementos a gris.
+
+En la clase penguin, cree un nombre de variable --pengiun-skin y dele un valor de gris.
+
+El código con la solución esta aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/create-a-custom-css-variable.html)
+
+### Use a custom CSS Variable
+
+Después de crear su variable, puede asignar su valor a otras propiedades CSS haciendo referencia al nombre que le dio.
+
+`` background: var(--penguin-skin);```
+
+Esto cambiará el fondo de cualquier elemento que esté apuntado a gris porque ese es el valor de la variable --penguin-skin. Tenga en cuenta que los estilos no se aplicarán a menos que los nombres de las variables coincidan exactamente.
+
+Aplique la variable --penguin-skin a la propiedad de background de fondo de las clases penguin-top, penguin-bottom, right-hand y left-hand.
+
+El código con la solución se encuentra aquí:[Downloand](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/use-a-custom-css-variable.html)
+
+### Attach a Fallback value to a CSS Variable
+
+Al usar su variable como un valor de propiedad CSS, puede adjuntar un valor de reserva al que su navegador volverá si la variable dada no es válida.
+
+Nota: este respaldo no se usa para aumentar la compatabilidad del navegador , y no funcionara en los navegadores IE. Más bien, se usa par que el navegador tenga un color para mostrar si no puede encontrar su variable.
+
+Así es como lo haces:
+
+`` background: var(--penguin-skin, black);``
+
+Esto establecerá el fondo en negro si su variable  no se configuró. Tenga en cuenta que esto puede ser útil para la depuración.
+
+Parece que hay un problema con las variables suministradas a las clases .penguin-top y .penguin-bottom. En lugar de corregir el error tipográfico, agregue un valor de reserva de negro a la propiedad de background de las clases .peguin-top y .penguin-bottom.
+
+En código con la solución se encuentra aquí.[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Basic_CSS/attach-a-fallback-value-to-a-css-variable.html)
+
+### Improve Compatibility with Browser Fallbacks
+
 
 
 
