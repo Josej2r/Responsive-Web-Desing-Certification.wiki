@@ -1,4 +1,4 @@
-# Applied Visual Design Challenges
+# Applied Visual Design 
 
 ## Introduction to the Applied Visual Design Challenges
 
