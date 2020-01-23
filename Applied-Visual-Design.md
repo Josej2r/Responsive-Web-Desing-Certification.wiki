@@ -283,6 +283,69 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Lock an Element to the Browser Window with Fixed Positioning
 
+El siguiente esquema de diseño que ofrece CSS es la posición ``fixed`` que es un tipo de posicionamiento absoluto que bloquea un elemento relativo a la ventana del navegador. Similar al posicionamiento absoluto, se usa con las propiedades de desplazamiento de CSS y también elimina el elemento del flujo normal del documento. Otros elementos ya no "se dan cuenta" de dónde está ubicado, lo que puede requerir algunos ajustes de diseño en otro lugar.
+
+Una diferencia entre ``fixed`` y ``absolute`` es que un elemento con una posición fija no se moverá cuando el usuario se desplace.
+
+La barra de navegación en el código está etiquetada con una identificación de navbar. Cambie su posición a fija y desplace 0 px desde la parte superior y 0px desde la izquierda. Después de agregar el código, desplace por la ventana de vista previa para ver cómo se mantiene la navegación en su lugar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/lock-an-element-to-the-browser-window-with-fixed-positioning.html)
+
+### Push Elements Left or Right with the float Property
+
+La siguiente herramienta de posicionamiento en realidad no utiliza la posición, sino que establece la propiedad ``float`` de un elemento. Los elementos flotantes se eliminan del flujo normal de un documento y se empujan hacia la izquierda o hacia la derecha del elemento principal que lo contiene. Se usa comúnmente con la propiedad ``width`` para especificar cuanto espacio horizontal requiere el elemento flotante.
+
+El marcado dado funcionará bien como un diseño de dos columnas, con la section y los aside elementos uno al lado del otro. Dale al elemento #left un item float a la izquierda y al elemento right un float a la derecha.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/push-elements-left-or-right-with-the-float-property.html)
+
+### Change the Position of Overlapping Elements with the z-index Property
+
+Cuando los elementos se posicionan para superponerse (es decir, usando position:absolute , relative, fixed, sticky), el elemento que aparece más adelante en el marcado HTML, por defecto, aparecerá en la parte superior de los otros elementos. Sin embargo, la propiedad z-index puede especificar el orden de cómo se apilan los elementos uno encima del otro. Debe ser un número entero, y los valores más altos para la propiedad de z-index de un elemento lo mueven más alto en la pila que aquellos con valores más bajos.
+
+Agregue una propiedad z-index al elemento con el nombre de la clase first (el rectángulo rojo) y configúrelo en un valor de 2 para que cubra el otro elemento (rectángulo azul).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/change-the-position-of-overlapping-elements-with-the-z-index-property.html)
+
+### Center an Element Horizontally Using the margin Property
+
+Otra técnica de posicionamiento es centrar un elemento de bloque horizontalmente. Una forma de hacerlo es establecer su margin en un valor de auto.
+
+Este método también funciona para imágenes. Las imágenes son elementos en línea de forma predeterminada, pero se pueden cambiar para bloquear cuando configura la propiedad de visualización para bloquear.
+
+Centre el div en la página agregando una propiedad de margin con un valor de auto.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/center-an-element-horizontally-using-the-margin-property.html)
+
+### Learn about Complementary Colors
+
+La teoría del color y su impacto en el diseño es un tema profundo y solo los aspectos básicos están cubiertos en los siguientes desafíos. En un sitio web, el color puede llamar la atención sobre el contenido, evocar emociones o crear armonía visual. El uso de diferentes combinaciones de colores realmente puede cambiar el aspecto de un sitio web, y se puede pensar mucho en elegir una paleta de colores que funcione con su contenido.
+La rueda de colores es una herramienta útil para visualizar cómo los colores se relacionan entre sí: es un círculo donde los tonos similares son vecinos y los tonos diferentes están más separados. Cuando dos colores están opuestos entre sí en la rueda, se denominan colores complementarios. Tienen la característica de que si se combinan, se "cancelan" entre sí y crean un color gris. Sin embargo, cuando se colocan lado a lado, estos colores aparecen más vibrantes y producen un fuerte contraste visual.
+
+Algunos ejemplos de colores complementarios con sus códigos hexadecimales son:
+
+```
+red (#FF0000) and cyan (#00FFFF)
+green (#00FF00) and magenta (#FF00FF)
+blue (#0000FF) and yellow (#FFFF00)
+```
+Esto es diferente al modelo de colores RYB obsoleto que a muchos de nosotros nos enseñaron en la escuela, que tienen diferentes colores primarios y complementario. La teoría moderna del color utiliza el modelo aditivo RGB (como en una pantalla de computadora) y el modelo sustractivo CMY (K) (como en la impresión) Lea [aquí](https://en.wikipedia.org/wiki/Color_model)para obtener más información sobre este tema complejo.
+
+Hay muchas herramientas de selección de color disponibles en línea que tienen la opción de encontrar el complemento de un color.
+
+Nota: Para todos los desafíos de color: el uso del color puede ser una forma poderosa de agregar interés visual a una página. Sin embargo, el color solo no debe usarse como la única forma de transmitir información importante porque los usuarios con discapacidad visual pueden no comprender ese contenido. Este problema se tratará con más detalle en los desafíos de Accesibilidad Aplicada.
+
+Cambie la propiedad, background-color de las clases blue y yellow a sus respectivos colores. Observe cómo los colores se ven diferentes uno al lado del otro en comparación con el fondo blanco.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/learn-about-complementary-colors.html)
+
+### Learn about Tertiary Colors
+
+
+
+
+
+
 
 
 
