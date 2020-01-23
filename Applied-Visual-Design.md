@@ -246,6 +246,46 @@ El código con la solución esta aquí:[Download](https://github.com/Josej2r/Res
 
 ### Change an Element's Relative Position
 
+CSS trata cada elemento HTML como su propio cuadro, que generalmente se conocoe como el  CSS Box Model. Los Block-level comienzan automáticamente en una nueva línea (piense en encabezados, párrafos y divisiones) mientras que los elementos en línea se ubican dentro de contenido circundante (como imágenes o tramos). El diseño predeterminado de los elementos de esta manera se denomina normal flow de un documento, pero CSS ofrece la propiedad de position para anularlo.
+
+Cuando la posición de un elemento se establece en ``relative``, le permite especificar cómo CSS debe moverlo en relación de la página. Se empareja con las propiedades de offset  de CSS de ``left`` or ``rigth`` y ``top`` o ``bottom``. Estos indican cuántos píxeles, porcentajes o ems alejan el elemento de donde se encuentra normalmente. El siguiente ejemplo aleja el párrafo 10px de la parte inferior:
+
+``` 
+p {
+  position: relative;
+  bottom: 10px;
+}
+```
+Cambiar la posición de un elemento a relativo no lo elimina del flujo normal; otros elementos a su alrededor todavía se comportan como si ese elemento estuviera en su posición predeterminada.
+Nota: El posicionamiento le brinda mucha flexibilidad y poder sobre el diseño visual de una página. Es bueno recordad que no importa la posición de los elementos, el marco HTML subyacente debe estar organizado y tener sentido cuando se lee de arria a abajo. Así es como los usuarios con discapacidad visual (que dependen de dispositivos de asistencia como lectores de pantalla) acceden a su contenido.
+
+Cambie la position de h2 a relative, y use un desplazamiento CSS para moverlo a 15px de la parte superior de donde se encuentra en el flujo normal. Observe que no hay impacto en las posiciones de los elementos h1 y p circundantes.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/change-an-elements-relative-position.html)
+
+### Move a Relatively Positioned Element with CSS Offsets
+
+Los desplazamientos CSS de top, bottom, left y right, le indican al navegador que tan lejos debe desplazarse un elemento en relación con el lugar donde se ubicaría en el flujo normal del documento. Esta desplazando un elemento lejos de un punto dado, lo que lo aleja del lado referenciado (efectivamente, la dirección opuesta). Como viste en el último desafío, el uso del desplazamiento superior movió el h2 hacia abajo. Del mismo modo, el uso de un desplazamiento hacia la izquierda mueve el elemento hacia la derecha.
+
+Use el desplazamiento CSS para mover h2 15px hacia la derecha y 10px hacia arriba.
+
+El código se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/move-a-relatively-positioned-element-with-css-offsets.html)
+
+### Lock an Element to its Parent with Absolute Positioning
+
+La siguiente opción para la propiedad de position es _absolute_, lo que bloque el elemento en su lugar en relación con su contenedor principal. A diferencia de la posición relativa, esto elimina el elemento del flujo normal del documento, por lo que los elementos circundantes lo ignoran. Las propiedades de desplazamiento CSS (top, bottom, left y right) se utilizan para ajustar la posición.
+
+Un matiz con posicionamiento absoluto es que estará bloqueado en relación con su ancestro posicionado más cercano. Si olcida agregar una regla de posición al elemento principal, (esto generalmente se hace usando position:relative,) el navegar seguirá buscando la cadena y , en última instancia, la etiqueta del cuerpo por defecto.
+
+Bloque el elemento #searchbar en la parte superior derecha de su sección padre declarando su posición como absoluta. Déle compensaciones superior y derecha de 50px cada una.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/lock-an-element-to-its-parent-with-absolute-positioning.html)
+
+### Lock an Element to the Browser Window with Fixed Positioning
+
+
+
+
 
 
 
