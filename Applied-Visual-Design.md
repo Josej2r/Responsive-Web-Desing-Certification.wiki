@@ -99,6 +99,94 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Adjust the background-color Property of Text
 
+En lugar de ajustar su fondo general o el color del texto para que el primer plano sea fácilmente legible, puede agregar un background-color al elemento que contiene el texto que desea enfatizar. Estes desafío usa rgba() en lugar de códigos hexadecimales o rgb().
+
+```
+rgba stands for:
+r = red
+g = green
+b = blue
+a = alpha/level of opacity
+```
+Los valores RGB pueden variar de 0 a 255. El valor alfa puede variar de 1, que es completamente opaco o color sólido, a 0, que es completamente transparente o claro. rgba() es excelente para usar en este caso, ya que le permite ajustar la opacidad. Esto significa que no tiene que bloquear completamente al fondo.
+
+Usará background-color : rgba(45, 45, 45, 0.1) para este desafío. Produce un color gris oscuro que es casi transparente dado el bajo color de opacidad de 0.1.
+
+Para que el texto se destaque más, ajuste el backgroun-color del h4 al valor dado rgba().
+
+También para el h4, elimine la propiedad de height y agregue padding de 10px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-background-color-property-of-text.html)
+
+### Adjust the Size of a Header Versus a Paragraph Tag
+
+El tamaño de fuente de las etiquetas de encabezado (h1 a h6) generalmente debe ser mayor que el tamaño de fuente de las etiquetas de párrafo. Esto facilita que el usuario entienda visualmente el diseño y el nivel de importancia de todo en la página. Utiliza la propiedad  font-size para ajustar el tamaño del texto en un elemento.
+
+Para hacer que el encabezado sea significativamente más grande que el párrafo cambie el tamaño de fuente de la etiqueta h4 a 27px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-size-of-a-header-versus-a-paragraph-tag.html)
+
+### Add a box-shadow to a Card-like Element
+
+La propiedad box-shadow aplica una o más sombras a un elemento.
+
+La propiedad box-shadow toma valores para:
+
+  * offset-x (qué tan lejos empujar la sombra horizontalmente).
+  * offset-y (qué tan lejos empujar la sombra verticalmente).
+  * blur-radius.
+  * spread-radius.
+  * color.
+en ese orden.
+
+Los valores de blur y spread son opcionales.
+
+Se pueden crear varias sombras de cuadro utilizando comas para separar las propiedades de cada elemento de cuadro de sombra.
+
+Aquí hay un ejemplo de CSS para crear múltiples sombras con algo de desenfoque (blur), en colores negros en su mayoría transparentes:
+
+``box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);`` 
+
+El elemento ahora tiene una identificacion de thumbnail. Con este selector ,use los valores de CSS del ejemplo anterior para colocar una sombra de cuadra en la tarjeta.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/add-a-box-shadow-to-a-card-like-element.html)
+
+### Decrease the Opacity of an Element
+
+La propiedad opacity en CSS se utiliza para ajustar la opacidad o, por lo contrario la transparencia de un elemento.
+
+```
+*  Un valor de 1 es opaco, que no es transparente en absoluto.
+*  Un valor de 0.5 es medio transparente.
+*  Un valor de 0 es completamente transparente.
+```
+
+El valor dado se aplicará a todo el elemento ya sea imagen con cierta transparencia, o los colores de primer plano y fondo para un bloque de texto.
+
+Establezca la opacidad de las etiquetas de link en 0.7 para seleccionarlas.
+
+En código con el texto se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/decrease-the-opacity-of-an-element.html) 
+
+### Use the text-transform Property to Make Text Uppercase
+
+La propiedad de text-transform en CSS se usa para cambiar la apariencia del texto. Es una forma conveniente de asegurarse de que el texto en una página web aparezca de manera consistente, sin tener que cambiar el contenido de texto de los elementos HTML reales.
+
+La siguiente tabla muestra cómo los diferentes valores de text-transform cambian el texto de ejemplo "Transform me"
+
+| Value | Result |
+| -- | -- | 
+| `` lowercase``  | "transform me" |
+| ``uppercase`` | "TRANSFORM ME" |
+| ``capitalize`` | "Transform Me" |
+| `` initial`` | Use the default value|
+| ``inherit`` | Usa el valor del  text-transform padre|
+| `` none`` | __Default:__ usa el texto original |
+
+Transforme el texto h4 en mayúsculas utilizando la propiedad text-transform.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-the-text-transform-property-to-make-text-uppercase.html)
+
+### Set the font-size for Multiple Heading Elements
 
 
 
