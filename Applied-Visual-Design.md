@@ -188,6 +188,62 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Set the font-size for Multiple Heading Elements
 
+La propiedad font-size se utiliza para especificar qué tan grande es el texto en un elemento dado. Esta regla se puede usar para múltiples elementos para crear consistencia visual del texto en una página. En este desafío, establecerá los valores para todas las etiquetas h1 a h6 para equilibrar los tamaños encabezado.
+* Set the font-size of the h1 tag to 68px.
+* Set the font-size of the h2 tag to 52px.
+* Set the font-size of the h3 tag to 40px.
+* Set the font-size of the h4 tag to 32px.
+* Set the font-size of the h5 tag to 21px.
+* Set the font-size of the h6 tag to 14px.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/set-the-font-size-for-multiple-heading-elements.html)
+
+### Set the font-weight for Multiple Heading Elements
+
+Establece el font-size de cada etiqueta de encabezado en el último desafío, aquí ajustara el font-weight.
+
+La propiedad de font-weight  establece qué tan grueso o delgado son los caracteres en una sección de texto.
+
+* Set the font-weight of the h1 tag to 800.
+* Set the font-weight of the h2 tag to 600.
+* Set the font-weight of the h3 tag to 500.
+* Set the font-weight of the h4 tag to 400.
+* Set the font-weight of the h5 tag to 300.
+* Set the font-weight of the h6 tag to 200.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/set-the-font-weight-for-multiple-heading-elements.html)
+
+### Set the font-size of Paragraph Text
+
+La propiedad font-size en CSS no se limita a los encabezados, se puede aplicar a cualquier elemento que contenga texto.
+
+Cambie el valor de propiedad font-size para el párrafo a 16px para que sea más visible.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/set-the-font-size-of-paragraph-text.html)
+
+### Set the line-height of Paragraphs
+
+CSS ofrece la propiedad line_height (interlineado) para cambiar la altura de cada línea en un bloque de texto. Como su nombre indica, cambia la cantidad de espacio vertical que obtiene cada línea de texto.
+
+Agregue la propiedad line-height a la etiqueta p y configúrela en 25px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/set-the-line-height-of-paragraphs.html)
+
+### Adjust the Hover State of an Anchor Tag
+
+Este desafío tocará el uso de pseudo-clases. Una pseudoclase es una palabra clave que se puede agregar a los selectores para seleccionar un estado específico del elemento.
+
+Por ejemplo, el estilo de una etiqueta de anclaje se puede cambiar para su estado de :hover pseudo-class . Aquí está el CSS para cambiar el color de la etiqueta de anclaje a rojo durante su estado de desplazamiento.
+
+```
+a:hover {
+  color: red;
+}
+```
+El editor de código tiene una regla CSS para diseñar todas las etiquetas en negro. Agregue una regla que para cuando el usuario pase el mouse sobre una etiqueta , el color sea azul.
+
+El código con la solución esta aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-hover-state-of-an-anchor-tag.html)
+
 
 
 
