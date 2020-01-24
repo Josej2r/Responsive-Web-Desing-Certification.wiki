@@ -478,6 +478,42 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Use the CSS Transform Property skewX to Skew an Element Along the X-Axis
 
+La siguiente función de la propiedad transform es skewX(), que sesga el elemento seleccionado a lo largo de su eje X (horizontal) en un grado dado. 
+
+El siguiente código sesga el elemento del párrafo en -32 grados a lo largo del eje X.
+
+```
+p {
+  transform: skewX(-32deg);
+}
+```
+Incline el elemento con id bottom a lo largo del ejeX con 24 grados utilizando la propiedad transform.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-the-css-transform-property-skewx-to-skew-an-element-along-the-x-axis.html)
+
+### Use the CSS Transform Property skewY to Skew an Element Along the Y-AxisPassed
+
+Dado que la función skewX() sesga el elemento seleccionado a lo largo del eje X en una grado dado, no es sorprendente que la propiedad skewY() sesgue un elemento a lo largo del eje Y (vertical).
+
+Incline el elemento con la id top -10 grados a lo largo del eje Y utilizando la propiedad de transform.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-the-css-transform-property-skewy-to-skew-an-element-along-the-y-axis.html)
+
+### Create a Graphic Using CSS
+
+Al manipular diferentes selectores y propiedades, puede crear formar interesantes. Uno de los más fáciles de probar es una forma de luna creciente. Para este desafío, debe trabajar con la propiedad box-shadow que establece la sombra de un elemento, junto con la propiedad border-radius que controla la redondez de las esquina del elemento.
+
+Creará un objeto redondo y transparente con una sombra nítida ligeramente desplazada hacia un lado: la sombra será la fomra de luna que ve.
+
+Para crear un objeto redondo, la propiedad radio del borde debe establecerse en un valor de 50%.
+
+Puede recordad de un desafío anterior que la propiedad de box-shadow toma valores para offset-x, offset-y, blur-radius, spread-radius y un valor de color en ese orden. Los valores de desenfoque y radio de propagación son opcionales.
+
+Manipule el elemento cuadrado en el editor para crear la forma de luna. Primer, cambie el color de fondo a transparente, luego configura la propiedad de border-radius a 50% para hacer la forma circular. Finalmente, cambie la propiedad box-shadow para establecer el offset-x en 25px, el offset-y en 10px y el blur-radius a o y el spread-radius a 0 y color azul.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-a-graphic-using-css.html)
+
+### Create a More Complex Shape Using CSS and HTML
 
 
 
