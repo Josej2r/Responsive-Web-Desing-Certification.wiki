@@ -341,6 +341,145 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Learn about Tertiary Colors
 
+Los monitores de computadores y las pantallas de dispositivos crean diferentes colores combinando cantidades de luz roja, verde y azul. Esto se conoce como el modelo de color aditivo RGB en la teoría moderna del color. El rojo, verde, y azul, se denominan colores primarios. La mezcla de dos colores primarios crean los colores secundarios cyan(G+B), magenta(R+G) y amarillo(R+G). Viste estos colores en el desafío de colores complementarios. Estos colores secundarios resultan ser el complemento del color primario no utilizado en su creación, y son opuestos a ese color primario en la rueda de colores. Por ejemplo, el magenta está hecho con ron y azul, y es complemento del verde.
+
+Los colores terciarios son el resultado de combinar un color primario con uno de sus colores secundarios vecinos. Por ejemplo, dentro del modelo de color RGB, el rojo (primario) y el amarillo (secundario) forman el naranja (terciario). Esto agrega seis colores más a una rueda de colores simples para un total de doce.
+
+Existen varios métodos para seleccionar diferentes colores que dan como resultado una combinación armoniosa en el diseño. Un ejemplo que puede usar colores terciarios se llama esquema de color complementario dividido. Este esquema comienza con un color base, luego lo combina con los colores adyacentes a su complemento. Los tres colores proporcionan un fuerte contraste visual en un diseño, pero son más sutiles que el uso de colores complementarios.
+
+Aquí hay tres colores creados usando el esquema de complemento dividido:
+
+| Color| Hex Code|
+| -- | -- | 
+| orange  | #FF7F00 |
+| cyan | #00FFFF |
+|raspberry | #FF007F |
+
+Cambie la propiedad background-color de las clases orange, cyan y raspberry a sus colores respectivos. Asegúrese de usar los códigos hexadecimales y no los nombres de los colores.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/learn-about-tertiary-colors.html)
+
+### Adjust the Color of Various Elements to Complementary Colors
+
+El desafío de colores complementarios mostró que los colores opuestos en la rueda de colores pueden hacer que se vean mas vibrantes cuando se colocan lado a lado. Sin embargo, el fuerte contraste visual puede ser discordante si se usa en exceso en un sitio web, y a veces puede hacer que el texto sea más difícil de leer si se coloca en un fondo de color complementario. En la práctica, uno de los colores suele ser dominante y el complemento se utiliza para atraer la atención visual a cierto contenido de la página.
+
+Esta página usará un tono de verde azulado (# 09A7A1) como color dominante, y su complemento naranja (# FF790E) para resaltar visualmente los botones de registro. Cambie el color de fondo del encabezado y pie de página de negro al color verde azulado. Luego cambie el color de texto h2 a verde azulado también. Finalmente, cambie el color de fondo del botón al color naranja.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-color-of-various-elements-to-complementary-colors.html)
+
+### Adjust the Hue of a Color
+
+Los colores tienen varias características que incluyen tono (hue), saturación (saturation) y luminosidad (lightness). CSS3 introdujo la propiedad hsl() como una forma alternativa de elegir un color al establecer directamente estas características.
+
+__Hue__ es lo que la gente generalmente piensa como 'color'. Si imagina un espectro de colores que comienza con el rojo a la izquierda, pasando por el verde en el medio y el azul a la derecha el tono es donde se ajusta un color a lo largo de esta línea. En hsl(), hue utiliza un concepto de rueda de color en lugar del espectro, donde el ángulo del color en el círculo se da como un valor entre 0 y 360.
+
+__Saturation__  es la cantidad de gris en un color. Un color complemente saturado no tiene gris, y un color mínimamente saturado es casi completamente gris. Esto se da como un porcentaje con 100% completamente saturado.
+
+__Lightness__ es la cantidad de blanco o negro en un color. Se da un porcentaje que varía de 0%(negro) a 100% (blanco), donde 50% es el color normal.
+
+Aquí hay algunos ejemplos del uso de hsl() con colores de luminosidad normal completamente saturados:
+
+| Color| HSL|
+| -- | -- | 
+| red| hsl(0, 100%, 50%)|
+| yellow| hsl(60, 100%, 50%) |
+|green| hsl(120, 100%, 50%) |
+|cyan|	hsl(180, 100%, 50%)|
+|blue|hsl(240, 100%, 50%)|
+|magenta|hsl(300, 100%, 50%)|
+
+Cambie el background-color de cada elemento div en función de los nombres de la clase usando hsl(). Los tres deben tener saturación total y luminosidad normal.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-hue-of-a-color.html)
+
+### Adjust the Tone of a Color
+
+La opción hsl() en CSS también facilita el ajuste del tono de un color. Mezclar el blanco con un tono puro crea un tinte de ese color y agregar negro dará un tono. Alternativamente, se produce un tono al agregar gris o al teñir y sombrear. Recuerde que la 's' y la 'l' de hsl() representan saturación y luminosidad respectivamente. El porcentaje de saturación cambia la cantidad de gris y el porcentaje de luminosidad determina cuánto blanco o negro hay en el color. Esto es útil cuando tiene un tono base que le gusta, pero necesita diferentes variaciones.
+
+Todos los elementos tiene un background-color predeterminado transparent. Nuestro elemento nav actualmente parece tener un fondo cian, porque el elemento detrás de él tiene un color de fondo establecido en cian. Agregue un color de fondo al elemento de nav para que use el mismo tono cian, pero tenga un 80% de saturación y 25% de luminosidad para cambiar su tono y sombra.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/adjust-the-tone-of-a-color.html)
+
+### Create a Gradual CSS Linear Gradient
+
+La aplicación de un color en elementos HTML no se limita a un tono plano. CSS proporciona la capacidad de usar transiciones de color, también conocidas como gradientes, en elementos. Se accede a esto a través de la función de linear-gradient ().
+
+Aquí la sintaxis general:
+
+```background: linear-gradient(gradient_direction, color 1, color 2, color 3, ...);
+```
+El primer argumento especifica la dirección desde la cual comienza la transición de color: puede expresar como un grado , donde 90deg hace un gradiente vertical, y 45deg está en angulo como una barra diagonal inversa. Los siguientes argumentos especifican el orden de los colores utilizados en el degrado.
+
+Ejemplo:
+
+```
+background: linear-gradient(90deg, red, yellow, rgb(204, 204, 255));
+```
+
+Use linear-gradient() para el fondo de los elementos div y configúrelo desde una dirección de 35 grados para cambiar el color de #CCFFFF  a  #FFCCCC.
+
+El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-a-gradual-css-linear-gradient.html)
+
+### Use a CSS Linear Gradient to Create a Striped Element
+
+La función repeating-linear-gradient() es muy similar a linear-gradient() con la gran diferencia de que repite el patrón de gradiente especificado repeating-linear-gradient() acepta una variedad de valores, pero para simplificar, trabajará con un valor de ángulo y valores de detención de color en este desafío.
+
+El valor del ángulo es la dirección del gradiente. Las paradas de color son como valores de ancho que marcan dónde tienen lugar una transición, y se dan con un porcentaje o una cantidad de píxeles.
+
+En el ejemplo mostrado en el editor de código, el gradiente comienza con el color amarillo a 0px que se combina con el segundo color azul a 40px de distancia desde el inicio. Dado que la siguiente parada de color también está en 40px, el gradiente cambia inmediatamente al tercer color verde, que a su vez se funde con el cuarto valor de color rojo, ya que está a 80px del comienzo del gradiente.
+
+Por este ejemplo, es útil pensar que el color se detiene como pares donde cada dos colores se mezclan.
+
+``0px [yellow -- blend -- blue] 40px [green -- blend -- red] 80px``
+
+Si los valores de detención de cada dos colores son el mismo color, la fusión no se nota porque está entre el mismo color, seguido de una transición difícil al siguiente color, por lo que terminas con rayas.
+
+Haga franjas cambiando el repeating-linear-gradient() para usar un ángulo de gradiente de 45 grados, luego configure las dos primeras paradas de color en amarillo y finalmente las dos paradas de segundo color en negro.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-a-css-linear-gradient-to-create-a-striped-element.html)
+
+### Create Texture by Adding a Subtle Pattern as a Background Image
+
+Una forma de agregar textura e interés a un fondo y hacer que se destaque más es agregar un patrón sutil. La clave es el equilibrio, ya que no desea que el fondo se destaque demasiado y se quite del primer plano. La propiedad background admite la funcion url(), para vincular una imagen de la textura o patrón elegido. La dirección del enlace está entre comillas dentro del paréntesis.
+
+Usando la url de https://cdn-media-1.freecodecamp.org/imgr/MJAkxbh.png , configure el fondo de toda la página con el selector de cuerpo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-texture-by-adding-a-subtle-pattern-as-a-background-image.html)
+
+### Use the CSS Transform scale Property to Change the Size of an Element
+
+Para cambiar la escala de un elemento CSS tiene la propiedad ``transform`` , junto con su función ``scale()``. El siguiente ejemplo de código duplica el tamaños de todos los elementos de p en la página:
+
+```
+p {
+  transform: scale(2);
+}
+```
+Aumente el tamaño del elemento con la id ball2 a 1.5 veces su tamaño original.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-the-css-transform-scale-property-to-change-the-size-of-an-element.html)
+
+### Use the CSS Transform scale Property to Scale an Element on Hover
+
+La propiedad transform tiene una variedad de funciones que le permiten scale, move, rotate, skew, etc tus elementos. Cuando se usa con la pseudo-clase :hover que especifican un cierto estado de un elemento, la propiedad de transform puede agregar fácilmete interactividad a sus elemento.
+
+Aquí hay un ejemplo para escalar los elementos del p a 2.1 veces su tamaño original cuando un usuario pasa el mouse por encima de ellos:
+
+```
+p:hover {
+  transform: scale(2.1);
+}
+```
+Nota: la aplicación de una transformación a un elemento, div también afectará a los elementos secundarios contenido en el div.
+
+Agregue una regla CSS para el estado de desplazamiento del div y use la propiedad de transformación para escala el elemento div a 1.1 veces su tamaño original cuando un usuario se desplaza sobre él.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-the-css-transform-scale-property-to-scale-an-element-on-hover.html)
+
+### Use the CSS Transform Property skewX to Skew an Element Along the X-Axis
+
+
+
 
 
 
