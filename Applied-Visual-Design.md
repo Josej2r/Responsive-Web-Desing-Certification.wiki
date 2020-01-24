@@ -542,7 +542,119 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Learn How the CSS @keyframes and animation Properties Work
 
-Para animar un elemento, debe conocer las propiedades de animación y la regla @keyframe. Las propiedades de animación controlan cómo debe comportarse la animación y la regla @keyframes controla lo que sucede durante esa animación. Hay ocho propiedades de animación en total. Este desafío lo mantendrá simple y cubrirá los dos más importantes primero:
+Para animar un elemento, debe conocer las propiedades de animación y la regla @keyframe. Las propiedades de animación controlan cómo debe comportarse la animación y la regla @keyframes controla lo que sucede durante esa animación. Hay ocho propiedades de animación en total. Este desafío lo mantendrá simple y cubrirá los dos más importantes, primero:
+
+``animation-name`` establece el nombre de la animación, que luego es utilizada por ``@keyframes`` para indicarle a CSS qué reglas van con qué animaciones.
+
+``animation-duration`` establece el periodo de tiempo para la animación.
+
+``@keyframes`` es cómo especificar exactamente qué sucede dentro de la animación a lo largo de la duración. Esto se hace dando propiedades CSS a "frames" durante la animación, con porcentajes que van del 0% al 100%. Si compara esto con una película, las propiedades CSS para 0% es cómo se muestra el elemento en la escena de apertura. Las propiedades CSS para el 100% es cómo aparece el elemento al final, justo antes de que se acumulen los créditos. Luego, CSS aplica la magia para hacer la transición del elemento durante la duración dada para representar la escena. Aquí hay un ejemplo para ilustrar el uso de @keyframes y las propiedades de animación:
+
+```
+#anim {
+  animation-name: colorful;
+  animation-duration: 3s;
+}
+
+@keyframes colorful {
+  0% {
+    background-color: blue;
+  }
+  100% {
+    background-color: yellow;
+  }
+}
+```
+Para el elemento con la id anima, el fragmento de código anterior establece el nombre de la animación en colorful y establece la duración de la animación en 3 segundos. Luego, la regla @keyframes se vincula a las propiedades de animación con el nombre colorful. Establece el color en azul al comienzo de la animación (0%) que pasará a amarillo al final de la animación (100%). No está limitado a solo las transiciones de principio a fin, puede establecer propiedades para el elemento para cualquier porcentaje entre 0% y 100%.
+
+Cree una animación para el elemento con la id rect, estableciendo el nombre de la animación en rainboe y animation-duration en 4 segundos. A continuación, declare una regla @keyframes y establezca el background-color al principio en azul, la mitad de la animación en verde y el final de la animación en amarillo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/learn-how-the-css-keyframes-and-animation-properties-work.html)
+
+### Use CSS Animation to Change the Hover State of a Button
+
+Puede usar CSS @keyframes para cambiar el color de un botón en su estado de desplazamiento.
+
+Aquí hay un ejemplo de cómo cambiar el ancho de una imagen al pasar el raton:
+
+```
+<style>
+  img:hover {
+    animation-name: width;
+    animation-duration: 500ms;
+  }
+
+  @keyframes width {
+    100% {
+      width: 40px;
+    }
+  }
+</style>
+
+<img src="https://bit.ly/smallgooglelogo" alt="Google's Logo" />
+```
+Tenga en cuenta que ms significa milisegundos, donde 1000ms es igual a 1s.
+
+Use CSS @keyframes para cambiar el backgroud-color del elemento botón para que se convierta en # 4791d0 cuando un usuario se desplaza sobre él. La regla @keyframes solo debe tener una entrada para el 100%.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-css-animation-to-change-the-hover-state-of-a-button.html)
+
+### Modify Fill Mode of an Animation
+
+Eso es genial, pero aún no funciona bien. Observe cómo se restablece la animación después de que hayan pasado 500ms, lo que hace que el botón vuelva al color original. Desea que el botón permanezca resaltado.
+
+Esto se puede hacer configurando la propiedad ``animation-fill-mode`` en ``forward``. El modo ``animation-fill-mode`` especifica el estilo aplicado a un elemento cuando la animación ha finalizado. Puedes configurarlo así:
+
+`` animation-fill-mode: forwards;``
+
+Establezca la propiedad animation-fill-mode del button:hover a forward para que el botón permanezca resaltado cuando un usuario pase el mouse sobre él.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/modify-fill-mode-of-an-animation.html)
+
+### Create Movement Using CSS Animation
+
+Cuando los elementos tienen una position, fixed (específica) o relative, las propiedades de desplazamiento CSS right, left, top y bottom se pueden usar en las reglas de animación para crear movimiento.
+
+Como se muestra en ejemplo a continuación, puede empujar el elemento de arriba a abajo configurando la propiedad top a 50% y keyframe a 50px, pero configurándolo en 0px para el primer frame 0% y el ultimo 100%.
+
+```
+@keyframes rainbow {
+  0% {
+    background-color: blue;
+    top: 0px;
+  }
+  50% {
+    background-color: green;
+    top: 50px;
+  }
+  100% {
+    background-color: yellow;
+    top: 0px;
+  }
+}
+```
+
+Agregue un movimiento horizontal a la animación div. Usando la propiedad left, y agregue a la regla @keyframes para que empiece a 0px en 0%, se mueva 25px para 50% y acabe en -25px para 100%. No reemplace la propiedad top en el editor, la animación debe tener movimiento vertical y horizontal.
+
+El código con la animación se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-movement-using-css-animation.html)
+
+### Create Visual Direction by Fading an Element from Left to Right
+
+Para este desafío, cambiará la opacidad de un elemento animado para que se desvanezca gradualmente a medida que llega al lado derecho de la pantalla.
+
+En la animación mostrada, el elemento redondo con el el fondo degrado se mueve hacia la derecha por la marca del 50% de la animación según la regla @keyframes.
+
+Apunte el elemento con id ball y agregue la propiedad opacity establecida 0.1 al 50%, para que el elemento se desvanezca a medida que se mueve hacia la derecha.
+
+El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-visual-direction-by-fading-an-element-from-left-to-right.html)
+
+### Animate Elements Continually Using an Infinite Animation Count
+
+
+
+
+
+
 
 
 
