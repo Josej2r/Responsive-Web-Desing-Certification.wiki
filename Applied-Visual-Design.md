@@ -538,8 +538,11 @@ A continuación, oriente el elemento heart (solo heart) y complete la propiedad 
 
 Finalmente, en el selector heart::before, establezca su propiedad content como una cadena vacía.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/create-a-more-complex-shape-using-css-and-html.html)
 
+### Learn How the CSS @keyframes and animation Properties Work
+
+Para animar un elemento, debe conocer las propiedades de animación y la regla @keyframe. Las propiedades de animación controlan cómo debe comportarse la animación y la regla @keyframes controla lo que sucede durante esa animación. Hay ocho propiedades de animación en total. Este desafío lo mantendrá simple y cubrirá los dos más importantes primero:
 
 
 
