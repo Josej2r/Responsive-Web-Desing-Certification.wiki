@@ -650,6 +650,63 @@ El código con la solución se encuentra aquí:[Dowload](https://github.com/Jose
 
 ### Animate Elements Continually Using an Infinite Animation Count
 
+Los desafíos anteriores cubrían cómo usar algunas de las propiedades de animación y la regla de @keyframes. Otra propiedad de animación es el animation-iteration-count , que le permite controlar cuantas veces le gustaría recorrer la animación. Aquí un ejemplo:
+
+``animation-iteration-count: 3;``
+
+En este caso, la animación se detendrá después de ejecutarse 3 veces, pero es posible hacer que la animación se ejecute continuamente estableciendo ese valor en infinito.
+
+Para mantener la bola rebotando a la derecha en bucle continuo, cambie la propiedad animation-iteration-count a infinite.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/animate-elements-continually-using-an-infinite-animation-count.html)
+
+### Make a CSS Heartbeat using an Infinite Animation Count
+
+Aquí hay un ejemplo más de animación continua con la propiedad animation-iteration-count que usa el corazón que diseño en un desafío anterior.
+
+La animación de un segundo de latidos consta de dos piezas animadas. Los elementos de heart (incluidos :before y :after ) se animan para cambiar el tamaño utilizando la propiedad de transform y el fondo de div para cambiar su color utilizando la propiedad background.
+
+Mantenga el corazón latiendo agregando la propiedad animation-iteration-count tanto para la clase back como la clase heart y establezca el valor en infinito. Los selectores heart:before y heart:after no necesita ninguna propiedad de animación.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/make-a-css-heartbeat-using-an-infinite-animation-count.html)
+
+### Animate Elements at Variable Rates
+
+Hay una variedad de formas de alternar las tasas de animación de elementos animados de manera similar. Hasta ahora, esto se ha logrado aplicando una propiedad de animation-iteration-count y estableciendo reglas @keyframes.
+
+Para ilustrar, la animación de la derecha consta de dos estrellas que disminuyen en tamaño y opacidad en la marca del 20% en la regla @keyframes, que crea la animación centelleante. Puede cambiar la regla @keyframes para uno de los elementos para que las estrellas parpadeen a diferentes velocidades.
+
+Modifique la tasa de animación para el elemento de clase llamado star-1 cambiando su regla @keyframes al 50%.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/animate-elements-at-variable-rates.html)
+
+### Animate Multiple Elements at Variable Rates
+
+En el desafío anterior, cambió las tasas de animación para dos elementos animados de manera similar al modificar sus reglas de @keyframes. Puede lograr el mismo objetivo manipulando la animation-duration de varios elementos.
+
+En la animación que se ejecuta en el editor de código, hay tres estrellas en el cielo que parpadean a la misma velocidad en un bucle continuo. Para que parpadeen a diferentes velocidades, puede establecer la propiedad de animation-duration en diferente valores para cada elemento.
+
+Establezca la animation-duration de los elementos con las clases star-1, star-2 star-3 en 1s, 0.9s y 1.1s respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/animate-multiple-elements-at-variable-rates.html)
+
+### Change Animation Timing with Keywords
+
+En las animaciones CSS, la propiedad animation-timing-function controla la rapidez con que un elemento animado cambia durante la duración de la animación. Si la animación es un automóvil que se mueve desde el punto A al punto B en un tiempo determinado (tu animation-duration), la animation-timing-function dice cómo el automóvil acelera y desacelera en el transcurso de la conducción.
+
+Hay varias palabras clave predefinidas disponibles para opciones populares. Por ejemplo, el valor predeterminado _ease_, que comienza lento se acelera en el medio y luego se desacelera nuevamente al final. Otras opciones incluyen _ease-out_, que es rápida el principio y luego se relentiza, la _ease-in_ que es lenta al principio, luego se acelera al final o _linear_  que aplica una velocidad de animación constante en todo momento.
+
+Para los elementos con id ball1 y ball2 agregue una animation-timing-function a cada uno, y establezca #ball1 para linear y #ball2 para ease_out. Observe la diferencia entre cómo se mueven los elementos durante la animación pero terminan juntos ya que comparten la misma animation-duration de 2 segundos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/change-animation-timing-with-keywords.html)
+
+### Learn How Bezier Curves Work
+
+
+
+
+
+
 
 
 
