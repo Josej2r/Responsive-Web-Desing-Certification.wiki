@@ -702,6 +702,56 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Learn How Bezier Curves Work
 
+El último desafío introdujo la propiedad animation-timing-function y algunas palabras clave que cambian la velocidad de una animación durante su duración. CSS ofrece una opción diferente a las palabras clave que proporciona un control aún más fino sobre cómo se desarrolla la animación mediante el uso de curvas Bezier.
+
+En las animaciones CSS, las curvas Bezier se usan con la función cubic-bezier. La forma de la curva representa cómo se desarrolla la animación. La curva vive en un sistema de coordenadas 1 por 1. El eje X de este sistema de coordenadas es la duración de la animación (piense en ella como una escala de tiempo), y el eje Y es el cambio en la animación.
+
+La función cubic-bezier consta de cuatro puntos principales que se encuentran en esta cuadricula 1 por 1: p0, p1, p2 y p3. p0 y p3 están configurados para usted : son los puntos iniciales y final que siempre se ubican respectivamente en el origen (0,0) y (1,1). Establece los valores x e y para los otros dos puntos, y donde los coloca en la cuadrícula dicta la forma de la curva para que la animación siga. Esto se hace en CSS declarando los valores x e y de los puntos "ancho" p1 y p2 en la forma: (x1, y1, x2, y2). Reuniendo todo esto, aquí hay un ejemplo de una curva Bezier en código CSS:
+
+``animation-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75);``
+
+En el ejemplo anterior, los valores x e y son equivalentes para cada punto (x1=0.25=y1 y x2=0.75=y2), que si recuerda de la clase de geometría , da como resultado una línea que se extiende desde el origen hasta el punto (1, 1). Esta animación es un cambio lineal de un elemento durante la duración de una animación, y es lo mismo que usar la palabra clave linear. En otras palabras, cambia a una velocidad constante.
+
+Para el elemento con la id ball1, cambie el valor de la propiedad de timing-function de linear a su valor equivalente con la función cubic-bezier. Use los valores de puntos dados en el ejemplo anterior.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/learn-how-bezier-curves-work.html)
+
+### Use a Bezier Curve to Move a Graphic
+
+Un desafío anterior discutió la palabra clave ease-out que describe un cambio de animación que se acelera primero y luego se ralentiza al final de la animación. A la derecha, se demuestra que la diferencia entre la palabra clave ease-out y la palabra clave linear. Se pueden lograr progresiones de animación similares a ease-out mediante el uso de una función de curva Bezier cúbica personalizada.
+
+En general, cambiar los puntos de anclaje p1 y p2 impulsa la creación de diferentes curvas de Bezier, que controlan cómo progresa la animación a través del tiempo. Aquí hay un ejemplo de una curva de Bezier que usa valore para imitar el estilo de ease-out.
+
+`` animation-timing-function: cubic-bezier(0, 0, 0.58, 1);``
+
+Recuerde que todas las funciones cubic-bezier comienzan con p0 en (0,0) y terminan con p3 en (1,1). En este ejemplo, la curva se mueve más rápido a través del eje Y (comienza en 0, va al valor p1 y de 0, luego va al valor p2 y de 1) que se mueve a través del X (0 para comenzar, luego 0 para p1, hasta 0.58 para p2). Como resultado, el cambio en el elemento animado progresa más rápido que el tiempo de la animación para ese segmento. Hacia el final de la curva, la relación entre el cambio en los valores x e y se invierte: el valor y se muve de 1 a 1 (sin cambio), y los valores x se mueven de 0.58 a 1, haciendo que los cambios de animación avancen más lentamente en comparación con la duración de la animación.
+
+Para ver el efecto de esta curva de Bezier en acción, cambie la animation-timing-function de la animación con id red a cubic-bezier con valores de x1, y1, x2, y2 establecidos respectivamente a 0, 0, 0.58, 1. Esto hará que ambos elementos progresen a través de la animación de manera similar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/use-a-bezier-curve-to-move-a-graphic.html)
+
+### Make Motion More Natural Using a Bezier Curve
+
+Este desafío anima un elemento para replicar el movimiento de una pelota que esta siendo malabarizada. Los desafíos anteriores cubrían las curvas Bezier, linear y ease-out,  sin embargo ninguna de ellas representa el movimiento de malabarismo con precisión. Necesita personalizar una curva de Bezier para esto.
+
+La animation-timing-function se repite automáticamente en cada fotograma clave cuando animation-iteration-count se establece en infinito. Dado que hay una regla de fotogramas establecida en la mitad de la duración de la animación (al 50%), da como resultado dos progresiones de animación idénticas en el movimiento hacia arriba y hacia abajo de la pelota.
+
+La siguiente curva cubica de Bezier simula un movimiento de malabarismo:
+
+`` cubic-bezier(0.3, 0.4, 0.5, 1.6);`` 
+
+Observe que el valor de y2 es mayor que 1. Aunque la curva de Bezier cúbica está asignada en un sistema de coordenadas 1 por 1 , y solo puede aceptar valores x de 0 a 1, el valor y se puede establecer en números mayores que uno. Esto da como resultado un movimiento de rebote que es ideal para simular la bola de malabarismo.
+
+Cambie el valor de animation-timing-function del elemento con id green a una cubic-bezier con los valores de x1, y1, x2, y2 establecidos respectivamente en 0.311, 0.441, 0.444, 1.649.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Visual_Design/make-motion-more-natural-using-a-bezier-curve.html)
+
+
+
+
+
+
+
 
 
 
