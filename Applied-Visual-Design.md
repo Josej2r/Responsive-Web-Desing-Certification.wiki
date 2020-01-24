@@ -515,6 +515,30 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Create a More Complex Shape Using CSS and HTML
 
+Una de las formas más populares del mundo es la forma del corazón, y en este desafío crearás una usando CSS puro. Pero primero, debe comprender los pseudo-elements ::before y ::after. Estos pseudo-elements se usan para agregar algo antes o después de un elemento seleccionado. En el siguiente ejemplo, un pseudo-elements ::before se usa para agregar un rectángulo a un elemento con el corazón de la clase heart:
+
+```
+.heart::before {
+  content: "";
+  background-color: yellow;
+  border-radius: 25%;
+  position: absolute;
+  height: 50px;
+  width: 70px;
+  top: -50px;
+  left: 5px;
+}
+```
+
+Para que los pseudo-elements ::before y ::after funcionen correctamente, deben tener una propiedad ``content`` definida. Esta propiedad generalmente se usa para agregar cosas como una foto o texto al elemento seleccionado. Cuando los pseudo-elements ::before y ::after se usan par hacer formas, la propiedad de content se requiere pero se establece en cadena vacía. En el ejemplo anterior, el elemento con la clase heart tiene un pseudo-element antes que produce un rectángulo amarillo con altura y ancho de 50px y 70px, respectivamente. Este rectángulo tiene esquinas redondeadas debido a su radio de borde del 25% y se coloca absolutamente a 5px desde la izquierda y 50px por encima de la parte superior del elemento.
+
+Transforma el elemento en la pantalla en un corazón. En el heart::after del selector, cambie el background-color a rosa y el border-radius a 50%.
+
+A continuación, oriente el elemento heart (solo heart) y complete la propiedad de transform. Use la función rotate() con -45 grados.
+
+Finalmente, en el selector heart::before, establezca su propiedad content como una cadena vacía.
+
+El código con la solución se encuentra aquí:[Download]()
 
 
 
