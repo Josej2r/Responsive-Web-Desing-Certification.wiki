@@ -51,5 +51,91 @@ El significado semántico significa que la etiqueta que usa alrededor del conten
 
 Si estuviera escribiendo un artículo con una introducción, un cuerpo y una conclusión, no tendría mucho sentido poner la conclusión como una subsección del cuerpo en su esquema. Debería ser su propia sección. Del mismo modo, las etiquetas de encabezado en una página web deben ir en orden e indicar las relaciones jeárquicas de su contenido.
 
+Los encabezados con rango igual (o superior) comienzan nuevas secciones implícitas, encabezados con subsecciones de inicio de rango inferior de la anterior.
+
+Como ejemplo, una página con un elemento h2 seguido de varias subsecciones etiquetadas con etiquetas h4 confundiría al usuario de un lector de pantalla. Con seix opciones, es tentador usar una etiqueta porque se ve mejor en un navegador, pero puede usar CSS para editar el tamaño relativo.
+
+Un último punto, cada página siempre debe tener un elemento h1 (y uno solo), que es el tema principal de su contenido. Este y los otros encabezados son utilizados en parte por los motores de búsqueda para comprender el tema de la página.
+
+Camper Car quiere una página en su sitio dedicada a convertirse en un ninja. Ayúdelo a arreglar los encabezados para que su marcado otorgue un significado semántico al contenido y muestre las relaciones adecuadas entre padres e hijos de sus secciones. Cambie todas las etiquetas h5 al nivel de encabezado adecuado para indicar que son subsecciones de las h2. Use etiquetas h3 para este propósito.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/use-headings-to-show-hierarchical-relationships-of-content.html) 
+
+### Jump Straight to the Content Using the main ElementPassed
+
+HTML5 introdujo una serie de elementos nuevos que brindan a los desarrolladores más opciones al tiempo que incorporan características de accesibilidad. Estas etiquetas incluyen main, header, footer, nav, article y section entre otro.
+
+Por defecto, un navegador representa estos elementos de manera similar al humilde div. Sin embargo, usarlos cuando sea apropiado le da un significado adicional en su marcado. El nombre de la etiqueta solo puede indicar el tipo de información que contiene, lo que agrega un significado semántico a ese contenido. Las tecnologías de asistencia pueden acceder a esta información para proporcionar un mejor resumen de la página u opciones de navegación para sus usuarios.
+
+El elemento ``main`` se usa para envolver el contenido principal, y solo debe haber uno por página. Está destinado a rodear la información relacionada con el tema central de su página. No esta destinado a incluir elementos que se repiten en las páginas, como enlaces de navegación o banners.
+
+La etiqueta ``main`` principal también tiene una característica de hito incorporada que la tecnología de asistencia puede usar para navegar rápidamente al contenido principal. Si alguna vez has visto un enlace "saltar al contenido principal" en la parte superior de una página, el uso de una etiqueta principal automáticamente brinda esa funcionalidad a los dispositivos de asistencia.
+
+Camper Cat tiene algunas grandes ideas para su página de armas ninja. Ayúdelo a configurar su marcado agregando etiquetas main, entre header y footer. Mantenga las etiquetas main vacías por ahora.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/jump-straight-to-the-content-using-the-main-element.html)
+
+### Wrap Content in the article Element
+
+``article`` es otro de los nuevos elementos HTML5 que agrega significado semántico a su marcado. ``Article`` es un elemento de sección y se utiliza para envolver contenido independiente y autónomo. La etiqueta funciona bien con entradas de blog, publicaciones en foros o artículos de noticias.
+
+Determinar si el contenido puede ser independiente suele ser una decisión, pero hay un par de pruebas simples que puede usar. Pregúntese si eliminó todo el contexto circundante, ¿tendría sentido ese contenido?. De manera similar para el texto, ¿el contenido se mantendría si estuviera en una fuente RSS?.
+
+Recuerde que las personas que utilizan tecnologías de asistencia confían en un marcado organizado y semánticamente significativo para comprender mejor su trabajo.
+
+__Nota sobre ``section`` y ``div``__
+
+El elemento section también es nuevo con HTML5 y tiene un significado semántico ligeramente diferente al del article. Un article es para contenido independiente, y una section es para agrupar contenido relacionado temáticamente. Se puede usar uno dentro del otro, según sea necesario. Por ejemplo, si un libro es el article, cada capítulo es una section. Cuando no haya una relación entre grupos de contenido, use un div.
+
+```
+<div> - groups content
+<section> - groups related content
+<article> - groups independent, self-contained content
+```
+
+Camper Car usó etiquetas de artículos par envolver las publicaciones en su página de blog, pero se olvidó de usarlas en la parte superior. Cambie la etiqueta div para usar una etiqueta de article en su lugar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/wrap-content-in-the-article-element.html)
+
+### Make Screen Reader Navigation Easier with the header Landmark
+
+El siguiente elemento HTML5 que agrega significado semántico y mejora la accesibilidad es la etiqueta de ``header``. Se utiliza para envolver información introductoria o enlaces de navegación para su etiqueta y funciona bien alrededor del contenido que se repite en la parte superior en varias páginas.
+
+``header`` comparte la función de hito incrustada que vio con main, lo que permite que las tecnologías de asistencia naveguen rápidamente a ese contenido.
+
+Nota: El ``header`` está destinado para su uso en la etiqueta ``body`` de su documento HTML. Esto es diferente al elemento head, el cual contiene el titulo de la página, la metainformación, etc.
+
+Camper Cat está escribiendo algunos excelentes artículos sobre entrenamiento ninja, y quiere agregar una página para ellos en su sitio. Cambie el div superior que actualmente contiene el h1 a una etiqueta de header en su lugar.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/make-screen-reader-navigation-easier-with-the-header-landmark.html)
+
+### Make Screen Reader Navigation Easier with the nav LandmarkPassed
+
+El elemento ``nav`` es otro elemento HTML5 con la característica de hito incrustada para facilitar la navegación 
+del lector de pantalla. Esta etiqueta está diseñada para envolver los principales enlaces de navegación en su página.
+
+Si hay enlaces de sitio repetidos en la parte inferior de la página, no es necesario marcar aquellos con una etiqueta de nav también. Usar una ``footer`` es suficiente.
+
+Camper Cat incluyó enlaces de navegación en la parte superior de su página de entrenamiento, pero los envolvió en un div. Cambie el div a una etiqueta de navegación para mejorar la accesibilidad en su página.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/make-screen-reader-navigation-easier-with-the-nav-landmark.html)
+
+### Make Screen Reader Navigation Easier with the footer Landmark
+
+Similar al ``header`` y ``nav`` el ``footer`` tiene una característica de hito incorporada que permite que los dispositivos de asistencia naveguen rápidamente hacia él.Se utiliza principalmente para contener información de copyright o enlaces a documentos relacionados que generalmente se encuentran en la parte inferior de una página.
+
+La página de entrenamiento de Caper Cat está haciendo un buen progreso. Cambie el div que utilizó para ajustar su información de copyright en la parte inferior de la página a un elemento footer.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/make-screen-reader-navigation-easier-with-the-footer-landmark.html)
+
+### Improve Accessibility of Audio Content with the audio ElementPassed
+
+
+
+
+
+
+
+
 
 
