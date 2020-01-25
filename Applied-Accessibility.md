@@ -234,6 +234,70 @@ Camper Cat está organizando un torneo de Mortal Kombat y quiere preguntar a sus
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/add-an-accessible-date-picker.html)
 
+### Standardize Times with the HTML5 datetime Attribute
+
+Continuando con el tema de la fecha, HTML5, también introdujo el elemento ``time`` con un atributo ``datetime`` para estandarizar las horas. Este un elemento inline que puede ajustar una fecha u hora en na página. El atributo datetime conserva el fórmato válido de esa fecha. Este es el valor al que acceden los dispositivos de asistencia. Ayuda a evitar confusiones al indicar una versión estandarizada de una época, incluso si está escrita de manera informal o coloquial en el texto.
+
+Aquí hay un ejemplo:
+
+```
+<p>Master Camper Cat officiated the cage match between Goro and Scorpion <time datetime="2013-02-13">last Wednesday</time>, which ended in a draw.</p>
+```
+¡Ya están disponibles los resultados de la encuesta!. Coloque una etiqueta de time alrededor del texto "Thursday, September 15<sup>th</sup>" y añada el atributo datatime configurado como "2016-09-15".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/standardize-times-with-the-html5-datetime-attribute.html)
+
+### Make Elements Only Visible to a Screen Reader by Using Custom CSS
+
+¿Te has dado cuenta que de todos los desafíos de accesibilidad aplicados hasta ahora ninguno ha utilizado CSS?. Esto es para mostrar la importancia de un esquema de documento lógico y el uso de etiquetas semánticas significativas alrededor de su contenido antes de presentar el aspecto del diseño visual.
+
+Sin embargo, la magia de CSS también puede mejorar la accesibilidad en su página cuando desea ocultar visualmente contenido solo para lectores de pantalla. Esto sucede cuando la información está en un formato visual (como gráfico), pero los usuarios de lectores de pantalla necesitan una presentación alternativa (como una tabla) para acceder a los datos. CSS utiliza para colocar los elementos solo del lector de pantalla fuera del área visual de la ventana principal del navegador.
+
+Aquí hay un ejemplo de las reglas CSS que logran esto:
+
+```
+.sr-only {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  top: auto;
+  overflow: hidden;
+}
+```
+Nota: los siguientes enfoques CSS NO harán lo mismo:
+
+* ``display: none;`` o `` visibility: hidden;`` oculta contenido para todos, incluidos los usuarios de lectores de pantalla.
+
+* Valores de 0 px para tamaño como width: 0px; height: 0px; elimina ese elemento del flujo de su documento, lo que significa que los lectores de pantalla lo ignorarán.
+
+Camper Cat creó un gráfico de barras apiladas realmente genial para su página de entrenamiento y puso los datos en una tabla para sus usuarios con discapacidad visual. La tabla ya tiene una clase ``sr-only`` pero las reglas CSS aún no se han completado. Dé a position un valor absoluto y un left de  -10000px, y el width y height un valor de 1px para ambos.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/make-elements-only-visible-to-a-screen-reader-by-using-custom-css.html)
+
+### Improve Readability with High Contrast Text
+
+El bajo contraste entre los colores de primer plano y fondo puede dificultar la lectura el texto. Un contraste suficiente mejora la legibilidad de su contenido, pero ¿qué significa exactamente "suficiente"?
+
+Las Pautas de Accesibilidad al Contenido en la Web (WCAG) recomiendan al menos una relación de contraste de 4.1 a 1 para texto normal. La relación se calcula comparando los valores de luminancia relativos de dos colores. Esto varía de 1:1 para el mismo color, o sin contraste, a 21:1 para blanco contra negro, el contraste más fuerte. Hay muchas herramientas de verificación de contraste disponibles en línea que calculan esta relación por usted. 
+
+La elección de Camper Cat de texto gris claro sobre fondo blanco para su reciente publicación en el blog tiene una relación de contraste de 1.5:1, lo que dificulta su lectura. Cambie el color del texto del gris actual a un gris más oscuro (# 636363) para mejorar la relación de contraste a 6:1.
+
+El código con la solución se encuentra aquí:[Donwload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/improve-readability-with-high-contrast-text.html)
+
+### Avoid Colorblindness Issues by Using Sufficient Contrast
+
+El color es una gran parte del diseño visual, pero su uso presenta dos problemas de accesibilidad. Primero, el color solo no debe usarse como la única forma de transmitir información importante porque los usuarios de lectores de pantalla no la verán. Segundo, los colores de primer plano y de fondo necesitan suficiente contraste para que los usuarios daltónicos puedan distinguirlos.
+
+Los desafíos anteriores cubrían tener alternativas de texto para abordar el primer problema.El último desafío introdujo herramientas de verificación de contraste para ayudar con el segundo. La relación de contraste recomendada por WCAG de 4.5:1 se aplica para el uso del color y las combinaciones de escala de grises.
+
+Los usuarios dáltonicos tienen problemas para distinguir algunos colores de otros, generalmente en tono, pero a veces también en luminosidad. Puede recordad que la relación de contraste se calcula utilizando los valores de luminancia relativa o luminosidad de los colores de primer plano y de fondo.
+
+En la práctica, se puede alcanzar la relación de contraste 4.5:1 sombreando (agregando negro) el color más oscuro y teñiendo (agregando blanco) el color más claro. Los tonos mas oscuros en la rueda de colores se consideran tonos azules, violetas, magentas y rojos, mientras que los colores más claros son naranjas, amarillos, verdes y verdes azulados.
+
+Camper Cat está experimentando con el uso del color para el texto y el fondo de su blog, pero su combinación actual de un fondo verdoso con un texto marrón tiene un relación de contraste de 2.5:1. Puede ajustar fácilmente la claridad de los colores ya que los declaró usando la propiedad CSS hsl()( que significa matiz, saturación, claridad) cambiando el tercer argumento. Incremente el  valor de claridad de background-color del 35% al 55% y disminuya el valor de claridad de color del 20% al 15%. Esto mejorara el contrastes a 5.9:1.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/avoid-colorblindness-issues-by-using-sufficient-contrast.html)
 
 
 
