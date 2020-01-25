@@ -130,6 +130,104 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Improve Accessibility of Audio Content with the audio ElementPassed
 
+El elemento HTML5 ``audio`` da un significado semántico cuando envuelve el sonido o el contenido de transmisión de audio en su marcado. El contenido de audio también necesita una alternativa de texto para que sea accesible a las personas sordas o con problemas de audición. Esto se puede hacer con texto cercano en la página o un enlace a una transcripción.
+
+La etiqueta ``audio`` admite el atributo de controles. Esto muestra los controles predeterminados de reproducción, pausa, y otros controles del navegador y admite la funcionalidad del teclado. Este un atributo booleano,lo que significa que no necesita un valor, su presencia en la etiqueta activa la configuración.
+
+Aquí un ejemplo:
+
+```
+<audio id="meowClip" controls>
+  <source src="audio/meow.mp3" type="audio/mpeg" />
+  <source src="audio/meow.ogg" type="audio/ogg" />
+</audio>
+```
+
+Nota: El contenido multimedia generalmente tiene componentes visuales y auditivos. Necesita subtítulos sincronizados y una transcripción para que los usuarios con discapacidad visual y/o auditiva puedan acceder a ella. Generalmente, un desarrollador web no es responsable de crear subtítulos o la transcripción, pero necesita saber para incluirlos.
+
+Es hora de tomar un descanso de Camper Cat y conocer a su compañero campista Zersiax, un defensor de la accesibilidad y un usuario de lector de pantalla. Para escuchar un clip de su lector de pantalla en acción, agregue un elemento de audio después de la p. Incluir el atributo controls. Luego coloque una etiqueta source dentro las etiquetas de audio con el atributo src establecido en "https://s3.amazonaws.com/freecodecamp/screen-reader.mp3" y escriba el atributo type como "audio/mpeg".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/improve-accessibility-of-audio-content-with-the-audio-element.html).
+
+###  Improve Chart Accessibility with the figure Element
+
+HTML5 introdujo el elemento ``figure`` junto con ``figcamption`` relacionada. Usados juntos, estos elementos envuelven una representación visual (como una imagen, diagrama o gráfico) junto con su título. Esto proporciona un aumento de accesibilidad doble al agrupar semánticamente el contenido relacionado y al proporcionar una alternativa de texto que explica la figura.
+
+Para visualizaciones de datos como grádicos, el subtítulo se puede usar para observar brevemente las tendendencías o conclusiones para usuarios con discapacidades visuales.Otro desafío cubre como mover una versión de tabla de los datos del gráfico fuera de la pantalla (usando CSS) para los usuarios de lectores de pantalla.
+
+Aquí hay un ejemplo: tenga en cuenta que la figcaption va dentro de las etiquetas de figure y se puede combinar con otros elementos:
+
+```<figure>
+  <img src="roundhouseDestruction.jpeg" alt="Photo of Camper Cat executing a roundhouse kick">
+  <br>
+  <figcaption>
+    Master Camper Cat demonstrates proper form of a roundhouse kick.
+  </figcaption>
+</figure>
+```
+Camper Cat está trabajando arduamente para crear un gráfico de barras apiladas que muestra la cantidad de tiempo por semana para pasar el entrenamiento en sigilo, combate y armas. Ayúdelo a estructurar mejor su página cambiando la etiqueta div que usó por una etiqueta de figure y la etiqueta p que rodea el título a una etiqueta de figcaption.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/improve-chart-accessibility-with-the-figure-element.html).
+
+### Improve Form Field Accessibility with the label Element
+
+Mejorar la accesibilidad con el marcado semántico HTML se aplica al uso de nombre de etiquetas y atributos apropiados. Los siguientes desafíos cubren algunos escenarios importantes utilizando atributos en formularios.
+
+La ``label`` envuelve el texto para un elemento de control de formulario específico, generalmente el nombre o la etiqueta para una opción. Esto vincula el significado al elemento y hace que el formulario sea más legible. El atributo for en un label asocia explícitamente esa etiqueta con el control de formulario y lo utilizan los lectores de pantalla.
+
+Aprendiste sobre los botones de radio y sus etiquetas en una lección pasada. En esa lección, envolvimos el elemento de entrada del botón radio dentro de un elemento label junto con el texto para poder hacer clic. Otra forma de lograr esto es mediante el uso del atributo for como se explica en esta lección.
+
+El valor de for debe ser el mismo que el valor del atributo id del control de formulario. Aquí hay un ejemplo:
+
+```
+<form>
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name">
+</form>
+```
+Camper Cat espera con mucho interés en sus reflexivas publicaciones en el blog y quiere incluir un formulario de registro por correo electrónico. Agregue un atributo for en label email que coincida con la id en su campo de entrada.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/improve-form-field-accessibility-with-the-label-element.html).  
+
+###  Wrap Radio Buttons in a fieldset Element for Better AccessibilityPassed
+
+El siguiente tema del formulario cubre la accesibilidad de los radio botones de opción. Cada opción recibe una etiqueta con un atributo for que se vincula con la id del elemento correspondiente como se cubrió en el último desafío. Dado que los botones de radio a menudo vienen en un grupo donde el usuario debe elegir uno, hay una manera de mostrar semánticamente que  las opciones son parte de un conjunto.
+
+La etiqueta ``fieldset`` rodea toda la agrupación de botones de radio para lograr esto. A menudo utiliza una etiqueta de ``legend`` para proporcionar una descripción de la agrupación, que los lectores de pantalla leen para cada opción en el elemento del conjunto de campos.
+
+El ``fielset`` envuelve ``legend`` pero no son necesarias cuando las opciones se explican por sí mismas, como una selección de género. Usar una label con el atributo for para cada radio botón es suficiente.
+
+Aquí un ejemplo:
+
+```
+<form>
+  <fieldset>
+    <legend>Choose one of these three items:</legend>
+    <input id="one" type="radio" name="items" value="one">
+    <label for="one">Choice One</label><br>
+    <input id="two" type="radio" name="items" value="two">
+    <label for="two">Choice Two</label><br>
+    <input id="three" type="radio" name="items" value="three">
+    <label for="three">Choice Three</label>
+  </fieldset>
+</form>
+```
+Camper Cat quiere información sobre el nivel ninja de sus usuarios cuando se registran en su lista de correo. Agregó un conjunto de radio botones y aprendió de nuestra última lección a usar etiquetas for para cada una de las elecciones. Sin embargo su código todavía necesita algo de ayuda. Cambie la etiqueta div que rodea los botones por una fielset y cambie la etiquera p dentro de ela por una legend.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/wrap-radio-buttons-in-a-fieldset-element-for-better-accessibility.html)
+
+### Add an Accessible Date Picker
+
+
+
+
+
+
+
+
+
+
+
 
 
 
