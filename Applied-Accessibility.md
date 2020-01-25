@@ -218,6 +218,25 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Add an Accessible Date Picker
 
+Los form a menudo incluyen el campo input, que se puede usar para crear varios controles de formulario diferentes. El atributo type en este elemento indica que tipo de entrada se creara. 
+
+Puede que haya nota que text y submit los tipos de entrada en desafíos anteriores, y HTML5 introdujo una opción para especificar un campo de date. Dependiendo del soporte del navegador, aparece un selector de fecha en el campo de entrada cuando está enfocado, lo que facilita el llenado de un formulario para todos los usuarios.
+
+Para los navegadores más antiguos, el tipo predeterminado será texto, por lo que ayuda a mostrar a los usuarios el formato de fecha esperado en la etiqueta o como texto de marcado de posición por si acaso.
+
+Aquí un ejemplo:
+
+```
+<label for="input1">Enter a date:</label>
+<input type="date" id="input1" name="input1">
+``
+Camper Cat está organizando un torneo de Mortal Kombat y quiere preguntar a sus competidores para ver qué fechas funcionan mejor. Agregue una etiqueta de entrada con un atributo de tipo date, un atributo de id llamado pickdate y un atributo de name llamado fecha.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/add-an-accessible-date-picker.html)
+
+
+
+
 
 
 
