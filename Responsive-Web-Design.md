@@ -44,3 +44,38 @@ La propiedad ``max-width`` del 100% escala la imagen para que se ajuste al ancho
 Agregue reglas de estilo para la etiqueta ``img`` para que responda al tamaño de su contenedor. Debería mostrarse como un block-level, debería ajustarse al ancho total de su contenedor sin estirarse, debería mantener su relación de aspecto original.
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/tree/master/Codes_Desing_Principles)
+
+### Use a Retina Image for Higher Resolution Displays
+
+Con el aumento de los dispositivos conectados a Internet, sus tamaños y especificaciones varían, y las pantallas que usan podrían ser diferentes externa e internamente. La densidad de píxeles es un aspecto que podría ser diferente en un dispositivo de otros y esta densidad se conoce como Pixel por pulgada (PPI) o Puntos por pulgada (DPI). La pantalla más famosa es la que se conoce como "Pantalla Retina" en la últimas computadoras portátiles Apple MacBook Pro y recientemente en las computadoras iMac. Debido a la diferencia en la densidad de píxeles entre las pantallas "Retina" y "No retina", algunas imágenes que no se han hecho con una pantalla de alta resolución en mente podrían verse "Pixeladas" cuando se muestran en una pantalla de alta resolución. La forma más simple de hacer que sus imágenes aparezcan correctamente en pantallas de alta resolución, como la "pantalla retina" de MacBook Pros es definir sus valore de ancho y alto como solo la mitad de lo que es el archivo original. Aquí hay un ejemplo de una imagen que solo usa la mitad de la altura y el ancho originales:
+
+```
+<style>
+  img { height: 250px; width: 250px; }
+</style>
+<img src="coolPic500x500" alt="A most excellent picture">
+```
+Establezca el ``width`` y el ``height`` de ``img`` a la mitad de sus valores originales. En este caso, tanto la altura original como el ancho original son 200px.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Desing_Principles/use-a-retina-image-for-higher-resolution-displays.html)
+
+### Make Typography Responsive
+
+En lugar de usar em o px para ajustar el tamaño del texto, puede usar unidades de ventana gráfica para una tipografía receptiva. Las unidades de ventana gráfica, como los porcentajes, son unidades relativas, pero se basan en elementos diferentes. Las unidades de la venta gráfica son relativas a las dimensiones de la ventana gráfica (ancho o alto) de un dispositivo, y los porcentajes son relativos al tamaño del elemento contenedor principal.
+
+Las cuatro unidades de ventana gráfica diferentes son:
+
+* ``vw`` ( viewport width): 10wv sería el 10% del ancho de la ventana gráfica.
+* ``vh`` (viewport height): 3vh sería el 3% de la altura de la ventana gráfica.
+* ``vmin`` (viewport minimum): 70vmin sería el 70% de la dimensión  más pequeña de la ventana gráfica (height o width).
+* ``vmas`` (viewport maximum): 100vmax sería el 100% de la dimensión más grande de la ventana gráfica (heigth o width).
+
+Aquí hay un ejemplo que establece una etiqueta de cuerpo al 30% del ancho de la ventana gráfica.
+
+`` body { width: 30vw; }`` 
+
+Establezca el width de h2 en el 80% del ancho de la vista y el ancho del párrafo como el 75% de la dimensión más pequeña de la vista.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Desing_Principles/make-typography-responsive.html)
+
+
