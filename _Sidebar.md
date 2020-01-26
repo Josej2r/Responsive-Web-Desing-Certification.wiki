@@ -3,4 +3,4 @@
    * [Basic CSS](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Basic-CSS)
    * [Applied Visual Design](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Applied-Visual-Design)
    * [Applied Accessibility](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Applied-Accessibility)
- 
+   * [Responsive Web Design](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Responsive-Web-Design)
