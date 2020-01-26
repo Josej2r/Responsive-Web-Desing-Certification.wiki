@@ -300,6 +300,75 @@ Camper Cat está experimentando con el uso del color para el texto y el fondo de
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/avoid-colorblindness-issues-by-using-sufficient-contrast.html)
 
 
+### Avoid Colorblindness Issues by Carefully Choosing Colors that Convey Information
+
+Hay varias formas de daltonismo. Estos pueden variar desde una sensibilidad reducida hasta una determinada longitud de onda de luz hasta la incapacidad de ver el color. La forma más común es una sensibilidad reducida para detectar verdes.
+
+Por ejemplo, si dos colores verdes similares son el color de primer plano y de fondo de su contenido, es posible que un usuario datltónico no pueda distinguirlos. los colores pueden considerarse vecinos en la rueda de colores, y esas combinaciones deben evitarse al transmitir información importante.
+
+Nota: Algunas herramientas de selección de color en línea incluyen simulaciones visuales de cómo aparecen los colores para diferentes tipos de daltonismo. Estos son excelentes recursos además de las calculadoras de verificación de contraste en línea.
+
+Camper Cat está probando diferentes estilos para un botón importante, pero el background-color amarillo (#FFFF33) y el color de texto verde (#33FF33) son matices contiguos en la rueda de colores y son prácticamente indistinguibles para algunos usuarios daltónicos. Su luminosidad es similar también falla la comprobación de la relación de contraste. Cambien el color de texto a azul oscuro (# 003366) para resolver ambos problemas.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/avoid-colorblindness-issues-by-carefully-choosing-colors-that-convey-information.html)
+
+### Give Links Meaning by Using Descriptive Link Text
+
+Los usuarios de lectores de pantalla tienen diferentes opciones para el tipo de contenido que lee su dispositivo. Esto incluye saltar a (o sobre) elementos de referencia, saltar al contenido principal u obtener un resumen de la página de los encabezados. Otra opción es escuchar solo los enlaces disponibles en una página.
+
+Los lectores de pantalla hacen esto leyendo el texto del enlace, o lo que hay entre las etiquetas de a. Tener una lista de enlaces "Haga clic aquí" o "leer más" no es útil. En su lugar, debe usar texto breve pero descriptivo dentro de las etiquetas <a> para proporcionar más significado a estos usuarios.
+
+El texto del enlace que Camper Cat está utilizando no es muy descriptivo sin el contexto circundante. Mueva la estiquetas de anclaje(a) para que envuelvan el texto "information about batteries" en lugar de "click here".
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/give-links-meaning-by-using-descriptive-link-text.html)
+
+### Make Links Navigable with HTML Access Keys
+
+HTML ofreces el atributo de acceskey para especificar un tecla de acceso directo para activar o enfocar un elemento. Esto puede hacer que la navegación sea más eficiente para los usuarios que solo usan el teclado.
+
+HTML5 permite que este atributo se use en cualquier elemento, pero es particularmente útil cuando se usa con los interactivos. Esto incluye enlaces, botones y controles de formulario.
+
+Aquí hay un ejemplo: `` <button accesskey="b">Important Button</button>``
+
+Camper Cat quiere que los enlaces alrededor de los dos títulos de artículos del blog tengan atajos de teclado para que los usuarios de su sitio puedan navegar rápidamente a la historia completa. Agregue un atributo de ```accesskey`` y configure el primero en "g" (para Garfield) y el segundo en "c" (para Chuck Norris).
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/make-links-navigable-with-html-access-keys.html)
+
+### Use tabindex to Add Keyboard Focus to an Element
+
+El atributo HTML ``tabindex`` tiene tres funciones distintas relacionadas con el foco del teclado de un elemento. Cuando está es un etiqueta, indica que ese elemento puede enfocarse. El valor (un número entero que es positivo, negativo o cero) determina el comportamiento.
+
+Ciertos elementos, como los enlaces y los controles de formulario, reciben automáticamente el foco del teclado cuando un usuario recorre un página. Está en el mismo orden en que los elementos vienen en el marcado de origen HTML. Esta misma funcionalidad se puede dar a otros elementos, como div, span y p , colocando un atributo tabindex="0" en ellos. Aquí hay un elemento ejemplo:
+
+``  <div tabindex="0">I need keyboard focus!</div>``
+
+Nota: Un valor de índice de tabulación  negativo (típicamente -1) indica que un elemento es enfocable, pero el teclado no puede acceder a él. Este método generalmente se usa para enfocar el contenido mediante programación (como cuando se activa un div utilizando para una ventana emergente), y está más allá del alcance de estos desafíos.
+
+Camper Cat creó una nueva encuesta para recopilar información sobre sus usuarios. Sabe que los campos de entrada obtienen automáticamente el foco del teclado, pero quiere asegurarse de que los usuarios de su teclado pausen las instrucciones mientras presionan los elementos. Agregue un atributo ``tabindex`` a la etiqueta p y establezca su valor en "0". Bonificación: el uso de tabindex también permite que la pseudoclase CSS :focus funcione en la etiqueta p.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/use-tabindex-to-add-keyboard-focus-to-an-element.html)
+
+### Use tabindex to Specify the Order of Keyboard Focus for Several Elements
+
+El atributo ``tabindex`` también especifica el orden exacto de tabulación de los elementos. Esto se logra cuando el valor del atributo se establece en un número positivo de 1 o superior. 
+
+Establecer el tabindex="1" traerá el foco del teclado a ese elemento primero. Luego, recorre la secuencia de valores de tabindex especificados (2, 3, etc), antes de pasar a los elementos predeterminados y tabindex="0".
+
+Es importante tener en cuenta que cuando el orden de tabulación se establece de esta manera, anula el orden predeterminado (que usa la fuente HTML). Esto puede confundir a los usuarios que esperan comenzar la navegación desde la parte superior de la página. Esta técnica puede ser necesaria en algunas circunstancias, pero en términos de accesibilidad, tenga cuidado antes de aplicarla.
+
+Aquí un ejemplo:
+```
+<div tabindex="1">I get keyboard focus, and I get it first!</div>
+
+<div tabindex="2">I get keyboard focus, and I get it second!</div>
+```
+
+Camper Cat tiene un campo de búsqueda en su página de Quotes Inspirational que planea colocar en la esquina superior derecha con CSS. Quiere que los controles del formulario de entrada y búsqueda de entrada sean los dos primeros elementos en el orden de tabulación. Agregue un atributo tabindex establecido en "1" a la entrada de búsqueda, y un atributo tabindex establecido en "2" a la entrada de envío.
+
+El código con la solución se encuentra aquí:[Dowload](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_Accessibility/use-tabindex-to-specify-the-order-of-keyboard-focus-for-several-elements.html)
+
+
+
 
 
 
