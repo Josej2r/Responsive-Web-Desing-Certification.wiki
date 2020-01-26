@@ -2,4 +2,4 @@
 
 ## Introduction to the CSS Flexbox Challenges
 
-### flex to Position Two Boxes
+### Use display: flex to Position Two Boxes
