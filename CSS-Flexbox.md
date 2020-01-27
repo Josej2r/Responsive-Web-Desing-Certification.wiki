@@ -64,7 +64,17 @@ El código con la solución se encuentra aquí:[Dowload](https://github.com/Jose
 
 ### Align Elements Using the justify-content Property
 
- 
+A veces, los elementos flexibles dentro de un contenedor flexible no llenan todo el espacio en el contenedor. Es común alinear y espaciar los elementos flexibles de cierta manera. Afortunadamente, la propiedad ``justify-content`` tiene varias opciones para hacer esto. Pero primero, hay que entender alguna terminología importante antes de revisar esas opciones.
+
+Aquí una imagen útil que muestra una fila para ilustrar los conceptos a continuación:
+![](https://www.w3.org/TR/css-flexbox-1/images/flex-direction-terms.svg) 
+
+Recuerde que establecer un contenedor flexible como una fila coloca los elementos flexibles uno al lado del otro de izquierda a derecha. Un contenedor flexible configurado como una columna coloca los elementos flexibles en una pila vertical de arriba a abajo. Para cada uno, la dirección en la que se disponen los elementos flexibles se denomina eje principal (main-axix). Para una fila, esta es una línea horizontal que atraviesa cada elemento. Y para una columna, el eje principal es una línea vertical a través de los elementos.
+
+Hay varias opciones sobre cómo espaciar los elementos flexibles a lo largo de la línea que es el eje principal. Uno de los más utilizados es ``justify-content: center;`` que alinea todos los elementos flexibles al centro del contenedor flexible. Otras opciones incluyen:
+
+
+
 
 
 
