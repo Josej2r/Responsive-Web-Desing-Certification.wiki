@@ -73,6 +73,87 @@ Recuerde que establecer un contenedor flexible como una fila coloca los elemento
 
 Hay varias opciones sobre cómo espaciar los elementos flexibles a lo largo de la línea que es el eje principal. Uno de los más utilizados es ``justify-content: center;`` que alinea todos los elementos flexibles al centro del contenedor flexible. Otras opciones incluyen:
 
+* ``flex_start``: alinea los elementos al inicio del contenedor flexible. Por una fila, esto empuja los artículos a la izquierda del contenedor. Para una columna, esto empuja los elementos a la parte superior del contenedor. Esta es la alineación predeterminada si no se especifica justify-content.
+
+* `` flex-row``: alinea los elementos al final del contenedor flexible. Por una fila, esto empuja los artículos a la derecha del contenedor. Para una columna, esto empuja los artículos al fondo del contenedor.
+
+* ``space-between``: alinea los elementos al centro del eje principal, con espacio adicional colocado entre los elementos. El primer y el último artículo se empujan hasta el borde del contenedor flexible. Por ejemplo, en una fila, el primer elemento está colocado contra el lado izquierdo del contenedor, el último elemento está contra el lado derecho del contenedor, luego el espacio restante se distribuye uniformemente entre los otros elementos.
+
+* ``space-around``: similar a space-between, pero el primer y el último elemento no están bloqueados en los bordes del contenedor, el espacio se distribuye alrededor de todos los elementos con medio espacio en cada extremo del contenedor flexible.
+
+* ``space-evely``: distribuye el espacio de manera uniforme entre los elementos flexibles con espacio completo en cada extremo del contenedor flexible.
+
+Un ejemplo ayuda a mostrar esta propiedad en acción. Agregue la propiedad CSS justify-content al elemento #box-container y asígnele un valor de center.
+
+__Bonus__
+
+Pruebe las otras opciones para la propiedad justify-content en el editor de código para ver su diferencias. Pero tenga en cuenta que un valor de center es el único que superará este desafío.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/align-elements-using-the-justify-content-property.html)
+
+### Use the justify-content Property in the Tweet Embed
+
+En el último desafío mostró un ejemplo de la propiedad justify-content. Para la inserción de tweets, esta propiedad se puede aplicar para alinear los elementos en el elemento .profile.name.
+
+Agregue la propiedad CSS justify-content al elemento .profile-name del encabezado y establezca el valor en cualquiera de las opciones del último desafío.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-justify-content-property-in-the-tweet-embed.html)
+
+### Align Elements Using the align-items Property
+
+La propiedad ``align-items`` es similar a ``justify-content``. Recuerde que la propiedad justify-content alineó los elementos flexibles a lo largo del eje principal. Para las filas, el eje principal es una línea horizontal y para las columnas es una línea vertical. 
+
+Los contenedores flexibles también tienen un cross axis (eje transversal) que es el opuesto del eje principal. Para las filas, el eje transversal es vertical y para las columnas, el eje transversal es horizontal. 
+
+CSS ofrece la propiedad de align-items para alinear los elementos flexibles a lo largo del eje transversal. Para una fila, le dice a CSS cómo empujar los elementos en toda la fila hacia arriba o hacia abajo dentro del contenedor. Y para una columna, cómo empujar todos los elementos hacia la izquierda o hacia la derecha dentro del contenedor.
+
+Los diferentes valores disponibles para align-items incluyen:
+
+* ``flex-start``: alinea los elementos al inicio del contenedor flexible. Para las filas, esto alinea los elementos a la parte superior del contenedor. Para las columnas, esto alinea los elementos a la izquierda del contenedor.
+
+* ``flex-end``: alinea los elementos al final del contenedor flexible. Para las filas, esto alinea los elementos al fondo del contenedor. Para las columnas, esto alinea los elementos a la derecha del contenedor.
+
+* ``center``: alinear elementos al centro. Para las filas, esto alinea verticalmente los elementos (igual espacio encima y debajo de los elementos). Para las columnas, esto los alinea horizontalmente (igual espacio a la izquierda y a la derecha de los elementos).
+* ``strech``: estirar los artículos para llenar el contenedor flexible. Por ejemplo, los elementos de las filas se estiran para llenar el contenedor flexible de arriba a abajo. Este es el valor predeterminado si no se especifica ningún valor de elementos de alineación.
+
+* ``baseline``: alinear elementos a sus líneas de base. La línea base es un concepto de texto, piense en ella como la línea en la que se ubican las letras.
+
+Un ejemplo ayuda a mostrar esta propiedad en acción. Agregue la propiedad CSS align-items al elemento #box-container y asígnele un valor de centro.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/align-elements-using-the-align-items-property.html)
+
+### Use the align-items Property in the Tweet Embed
+
+El último desafío introdujo la propiedad align-items y dio un ejemplo. Esta propiedad se puede aplicar a algunos elementos del tweet para alinear los elementos flexibles dentro de ellos. 
+
+Agregue la propiedad CSS align-items al elemento .follow-btn del encabezado. Establecer el valor al centro.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/tree/master/Codes_CSS_Flexbox)
+
+### Use the flex-wrap Property to Wrap a Row or Column
+
+CSS flexbox tiene un función para dividir un elemento flexible en varias filas o columnas. Por defecto, un contenedor flexible se ajustará a todos los elementos flexibles. Por ejemplo, una fila estará en una sola línea.
+
+Sin embargo, el uso de la propiedad ``flex-wrap`` le dice a CSS que ajuste los elementos. Esto significa que los elementos adicionales se mueven a una nueva fila o columna. El punto de ruptura de dónde ocurre el envoltorio depende del tamaño de los artículos y del tamaño del contenedor.
+
+CSS también tiene opciones para la dirección del ajuste:
+
+* ``nowrap``: esta es la configuración predeterminada y no ajusta los elementos.
+
+* ``wrap``: ajusta los elementos de izquierda a derecha si están en una fila, o de arriba a abajo si están en una columna.
+
+* `` wrap-reverse``: ajusta los elementos de derecha a izquierda si están en una fila, o de abajo hacia arriba si están en una columna.
+
+El diseño actual tiene demasiados cuadros para una fila. Agregue la propiedad CSS flex-box al elemento #box-container y dele un valor de wrap.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-wrap-property-to-wrap-a-row-or-column.html)
+
+### 
+
+
+
+
+
 
 
 
