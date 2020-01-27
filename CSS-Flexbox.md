@@ -148,7 +148,72 @@ El diseño actual tiene demasiados cuadros para una fila. Agregue la propiedad C
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-wrap-property-to-wrap-a-row-or-column.html)
 
-### 
+### Use the flex-shrink Property to Shrink Items
+
+Hasta ahora, todas las propiedades en los desafíos se aplican al contenedor flexible (el padre de los elementos flexibles). Sin embargo, hay varias propiedades útiles para los elementos flexibles.
+
+El primero es la propiedad ``flex-shrink``. Cuando se usa, permite que un articulo se encoja si el contenedor flexible es demasiado pequeño. Los elementos se reducen cuando el ancho del contenedor principal es menor que el ancho combinado de todos los elementos flexibles dentro de el.
+
+La propiedad flex-shrink toma números como valores. Cuanto mayor sea el número, mas se reducirá en comparación con los otros elementos en el contenedor. Por ejemplo, si un articulo tiene un valor de contracción flexible de 1 y el otro tiene un valor de contracción flexible de 3, el que tiene el valor de 3 se reducirá tres veces más que el otro.
+
+Agregue la propiedad CSS flex-shrink a #box-1 y #box-2. De a #box-1 un valor de 1 y #box-2 un valor de 2.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-shrink-property-to-shrink-items.html)
+
+### Use the flex-grow Property to Expand Items
+
+Lo opuesto a flex-shrink es la propiedad flex-grow. Recuerde que el encogimiento flexible controla el tamaño de los artículos cuando contenedor se encoge. La propiedad ``flex-grow`` controla el tamaño de los elementos cuando se expande el contenedor principal.
+
+Usando un ejemplo similar del último desafío, si un articulo tiene un valor de flex-grow de 1 y el otro tiene un valor de 3, el que tiene el valor 3 crecerá tres veces más que el otro.
+
+Agregue la propiedad CSS flex-grow a #box-1 y #box-2. De un valor de 1 y 2 respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-grow-property-to-expand-items.html)
+
+### Use the flex-basis Property to Set the Initial Size of an Item
+
+La propiedad ``flex-basis`` especifica el tamaño inicial del elemento antes de que CSS realice ajustes con flex-shrink o flex-grow.
+
+Las unidades utilizadas por la propiedad de flex-basis son las mismas que otras propiedades de tamaño (px, em, %, etc). El valor auto dimensiona los elementos según el contenido.
+
+Establezca el tamaño inicial de los flex-basic. Agregue la propiedad CSS de flex-basic tanto a #box-1 y #box-2. Dé a #box-1 un valor de 10em y #box-2 un valor de 20em.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-basis-property-to-set-the-initial-size-of-an-item.html)
+
+### Use the flex Shorthand Property
+
+Hay un acceso directo disponible para establecer varias propiedades flex a la vez. Las propiedades de flex-grow y flex-shrink y flex-basis se pueden configurar juntas mediante la propiedad ``flex``;
+
+Por ejemplo, ``flex: 1 0 10px;`` configúra el elemento para  flex-grow:1, flex-shrink:0, y flex-basis:10px;.
+
+La configuración predeterminada de la propiedad es: `` flex: 0 1 auto;``.
+
+Agregue la propiedad CSS flex a #box-1 y #box-2. Dé a #box-1 los valores de flex-grow:2 , flex-shrink:2 y flex-basis: 150px. Dé a #box-2 los valores de flex-grow:1, flex-shrink:1 y flex-basis:150px.
+
+Estos valores harán que #box-1 crezca para llenar el espacio extra al doble de la tasa de #box-2 cuando el contenedor es mayor a 300px y se contrae al doble de la tasa de #box-2 cuando el contenedor tiene menos de 300px. 300px es el tamaño combinado de los valores de flex-basis de los dos cuadros.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-flex-shorthand-property.html)
+
+### Use the order Property to Rearrange Items
+
+La propiedad de ``order`` se usa para indicarle a CSS el orden de cómo apareceran los elementos flexibles en el contenedor flexible. Por defecto, los elementos aparecerán en el mismo orden en que vienen en el código fuente HTML. La propiedad toma números como valores y se pueden usar números negativos.
+
+Agregue la propiedad order a #box-1 y #box-2. De un valor de 2 y 1 respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-order-property-to-rearrange-items.html)
+
+### Use the align-self Property
+
+La propiedad final para los elementos flexibles es ``align-self``. Esta propiedad le permite ajustar la alineación de cada elemento individualmente, en lugar de configurarlos todos a la vez. Esto es útil ya que otras técnicas de ajuste comunes que utilizan las propiedades CSS, ``float``, ``clear`` y ``vertical-align`` no funcionan en elementos flexibles.
+
+`` align-self`` acepta los mismos valores que ``align-items`` y anulará cualquier valor establecido por la propiedad align-items.
+
+Agregue la propiedad CSS align-self a ambas #box-1 y #box-2, con un valor de center y flex-end respectivamente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Flexbox/use-the-align-self-property.html)
+
+
+
 
 
 
