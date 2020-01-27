@@ -5,4 +5,4 @@
    * [Applied Accessibility](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Applied-Accessibility)
    * [Responsive Web Design](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/Responsive-Web-Design)
    * [CSS Flexbox](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/CSS-Flexbox)
-   *[CSS Grid](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/CSS-Grid)
+   * [CSS Grid](https://github.com/Josej2r/Responsive-Web-Desing-Certification/wiki/CSS-Grid)
