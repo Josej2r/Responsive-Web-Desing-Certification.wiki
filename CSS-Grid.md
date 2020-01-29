@@ -128,8 +128,103 @@ En CSS grid, el contenido de cada elemento se encuentra en un cuadro que se deno
 
 Use la propiedad ``justify-self`` para centrar el elemento con la clase ``item2``.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/align-an-item-horizontally-using-justify-self.html)
 
+### Align an Item Vertically using align-self
 
+Del mismo modo que puede alinear un elemento horizontalmente, también hay una manera de alinearlo verticalmente. Para hacer esto, utiliza la propiedad ``align-self`` en un elemento. Esta propiedad acepta los mismo valores que justify-self del último desafío.
+
+Alinee el elemento con la clase del item3 verticalmente al end.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/align-an-item-vertically-using-align-self.html)
+
+### Align All Items Horizontally using justify-items
+
+A veces, desea que todos los elementos de su cuadrícula CSS compartan la misma alineación. Puede usar las propiedades aprendidas previamente y alinearlas individualmente, o puede alinearlas todas a la vez horizontalmente utilizando justify-items en su contenedor de cuadrícula. Esta propiedad puede aceptar los mismo valores que aprendió en los desafíos anteriores, la diferencia es que moverá todos los elementos de nuestra cuadrícula a la alineación deseada.
+
+Use esta propiedad para centrar todos nuestros items horizontalmente.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/align-all-items-horizontally-using-justify-items.html)
+
+### Align All Items Vertically using align-items
+
+El uso de la propiedad ``align-items`` en un contenedor de cuadrícula establecerá la alineación vertical para todos los elementos de nuestra cuadrícula. 
+
+Úselo ahora para mover todos los elementos al final de cada celda.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/align-all-items-vertically-using-align-items.html)
+
+### Divide the Grid Into an Area Template
+
+Puede agrupar celdas de su cuadrícula en un área y asignarle un nombre personalizado. Haga esto usando ``grid-template-areas`` en el contenedor de esta manera:
+
+```
+grid-template-areas:
+  "header header header"
+  "advert content content"
+  "footer footer footer";
+```
+El código anterior combina las tres celdas superiores en un área denominada header, las tres celdas inferiores en un área footer, y forma dos áreas en la fila central; advert y content. Nota: Cada palabra en el código representa una celda y cada par de comillas representa una fila. Además de las etiquetas personalizadas, puede usar un punto (.). Para designar una celda vacía en la cuadrícula.
+
+Coloque la plantilla de área de modo que la celda etiquetada como advert se convierta en celda vacía.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/divide-the-grid-into-an-area-template.html)
+
+### Place Items in Grid Areas Using the grid-area Property
+
+Después de crear una plantilla de área para su contenedor de cuadrícula, como se muestra en el desafío anterior, puede colocar un elemento en su área personalizada haciendo referencia al nombre que le dio. Para hacer esto, use la propiedad de ``grid-area`` en un elemento como este:
+
+```
+.item1 {
+  grid-area: header;
+}
+```
+Esto permite que la cuadrícula sepa que desea que la clase item1 vaya en el área denominada header. En este caso, el elemento utilizará toda la fila superior porque esa fila completa se denomina área de encabezado.
+
+Coloque un elemento con la clase item5 en el área de footer utilizando la propiedad grid-area.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/place-items-in-grid-areas-using-the-grid-area-property.html)
+
+### Use grid-area Without Creating an Areas Template
+
+La propiedad de ``grid-area`` que aprendió en el último desafío se puede usar de otra manera. Si su cuadrícula no tiene una plantilla de áreas para hacer referencia, puede crear un área sobre la marcha para que un elemento se coloque así:
+
+`` item1 { grid-area: 1/1/2/4; }``
+
+Esto está utilizando los números de línea que aprendió anteriormente para definir dónde estará el área para este elemento. Los números en el ejemplo anterior representa estos valores:
+
+`` grid-area: horizontal line to start at / vertical line to start at / horizontal line to end at / vertical line to end at;``
+
+Entonces, el elemento en el ejemplo consumirá las filas entre las líneas 1 y 2, y las columnas entre las líneas 1 y 4.
+
+Usando la propiedad grid-area coloque el elemento item5 entre las líneas horizontales tercera y cuarta y entre las líneas verticales primera y cuarta.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/use-grid-area-without-creating-an-areas-template.html)
+
+### Reduce Repetition Using the repeat Function
+
+Cuando utilizó ``grid-template-columns`` y ``grid-template-rows`` para definir la estructura de una cuadrícula, ingresó un valor para cada fila o columna que creó.
+
+Digamos que desea una cuadrícula con 100 filas de la misma altura. No es muy práctico insertar 100 valores individualmente. Afortunadamente, hay una mejor manera: mediante el uso de la función ``repeat`` para especificar la cantidad de veces que desea que se repita su columna o fila, seguido de una coma y el valor que desea repetir. 
+
+Aquí hay un ejemplo que crearía la cuadrícula de 100 filas, cada fila de 50px de alto.
+
+`` grid-template-rows: repeat(100, 50px);``
+
+También puede repetir múltiples valores con la función de repetición e insertar la función entre otros valores al definir una estructura de cuadrícula. Así es como se ve:
+
+`` grid-template-columns: repeat(2, 1fr 50px) 20px;``
+
+Esto se traduce en:
+
+`` grid-template-columns: 1fr 50px 1fr 50px 20px;``
+
+Nota: el 1 fr 50px se repite dos veces seguido de 20px.
+
+Use ``repeat`` para eliminar la propiedad grid-template-columns.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/reduce-repetition-using-the-repeat-function.html)
+
+### Limit Item Size Using the minmax Function
 
 
