@@ -227,4 +227,58 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 ### Limit Item Size Using the minmax Function
 
+Hay otra función incorporada para usar con ``grid-template-rows`` y ``grid-template-rows`` llamada ``minmax``. Se utiliza para limitar el tamaño de los elementos cuando el contenedor de cuadrícula cambia de tamaño. Para hacer esto, debe especificar el rango aceptable para su artículo. Aquí hay un ejemplo:
+
+`` grid-template-columns: 100px minmax(50px, 200px);``
+
+En el código anterior, grid-template-columnas está configurado para crear dos columnas; el primero tiene un ancho de 100px y el segundo tiene un ancho mínimo de 50px y un ancho máximo de 200px.
+
+Usando la función minmax, reemplace el 1fr en la función de repetición con un tamaño de columna que tenga el ancho mínimo de 90px y el ancho máximo de 1fr, y cambie el tamaño del panel de vista previa para ver el efecto.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/limit-item-size-using-the-minmax-function.html)
+
+### Create Flexible Layouts Using auto-fill
+
+La función de repetición viene con una opción llamada autocompletar. Esto le permite insertar automárticamente tantas filas o columnas del tamaño deseado como sea posible, dependiendo del tamaño del contenedor. Puede crear diseños flexibles al combinar ``auto-fill`` con ``minmax`` , de esta manera:
+
+``` repeat(auto-fill, minmax(60px, 1fr));```
+
+Cuando el contenedor cambia de tamaño, esta configuración sigue insertando columnas de 60px y estirándolas hasta que pueda insertar otra.
+Nota: Si su contenedor no puede acomodar todos sus artículos en una fila, los moverá a uno nuevo.
+
+En la primera cuadrícula, use autocompletar con repeat para llenar la cuadrícula con columnas que tengan un ancho mínimo de 60px y un máximo de 1fr. Luego cambie el tamaño de la vista previa para ver la acción de auto-fill.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/create-flexible-layouts-using-auto-fill.html)
+
+### Create Flexible Layouts Using auto-fit
+
+``auto-fit`` funciona casi de manera idéntica al llenado automático. La única diferencia es que cuando el tamaño del contenedor excede el tamaño de todos los artículos combinados, el auto-fill sigue insertando filas o columnas vacías y empujan sus artículos hacia un lado, mientras que ``auto-fit`` contrae esas filas o columnas vacías y estira sus artículos para que se ajusten al tamaño del contenedor.
+
+Nota:Si su contenedor no puede acomodar todos sus artículos en un fila, los moverá a uno nuevo.
+
+En la segunda cuadrícula, use el auto-fit con repeat para llenar la cuadrícula con columnas que tengan un ancho mínimo de 60px y máximo de 1fr. Luego, cambie el tamaño de la vista previa para ver la diferencia.
+
+El código con la solución se encuentra aquí:[Download]()
+
+### Use Media Queries to Create Responsive Layouts
+
+CSS grid puede ser una manera fácil de hacer que su sitio sea más receptivo mediante el uso de consultas de medios para reorganizar las áreas de cuadrícula, cambiar las dimensiones de una cuadrícula y reorganizar la ubicación de los elementos.
+
+En la vista previa, cuando el ancho de la ventana gráfica es de 300px o más, el número de columnas cambia de 1 a 2. El área de publicidad ocupa la columna izquierda por completo.
+
+Cuando el ancho de vista es de 400px o más, haga que el área del encabezado ocupe completamente la fila superior y el área de pie de página ocupe la fila inferior por completo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/use-media-queries-to-create-responsive-layouts.html)
+
+### Create Grids within Grids
+
+Convertir un elemento en una cuadrícula solo afecta el comportamiento de sus descendientes directos. Entonces, al convertir un descendiente directo en una cuadrícula, tiene una cuadrícula dentro de una cuadrícula.
+
+Por ejemplo, al establecer las propiedades de display y grid-template-columns del item3, crea una cuadrícula dentro de su cuadrícula.
+
+Convierta el item3, en una cuadrícula de dos columnas con un ancho auto y 1fr usando display y grid-template-columns.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Responsive-Web-Desing-Certification/blob/master/Codes_CSS_Grid/create-grids-within-grids.html)
+
+
 
